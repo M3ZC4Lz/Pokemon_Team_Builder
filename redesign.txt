@@ -1,0 +1,275 @@
+# Pokémon Champions AI Team Builder — Complete Pixel Art UI Redesign
+
+## Objective
+
+Completely redesign the existing Pokémon Champions AI Team Builder website into a polished, immersive Pokémon Pixel RPG experience.
+
+Use the provided reference image as the primary visual direction.
+
+The entire website should feel like a modern Pokémon game interface inspired by classic 16-bit Pokémon RPGs, combining nostalgic pixel art aesthetics with clean, modern web UI/UX.
+
+**Important:** This is a UI/UX redesign of the existing application, not a request to rebuild the application from scratch.
+
+## 1. Design Direction
+
+Adopt a consistent Pokémon Pixel Art / 16-bit RPG visual identity throughout the entire application.
+
+Visual characteristics:
+- Classic Pokémon RPG atmosphere.
+- High-quality 16-bit pixel art environments.
+- Pokémon-inspired game interface.
+- Pixel-style borders, panels, buttons, and decorative elements.
+- Rich blue, white, yellow, and green color palette.
+- Pixel-inspired typography that remains highly readable.
+- Carefully designed spacing, alignment, and visual hierarchy.
+
+The result should look like an actual Pokémon game interface rather than a conventional administrative dashboard with pixel decorations.
+
+## 2. Global Background & Environment
+
+Redesign the application background with a Pokémon-inspired pixel art environment.
+
+Requirements:
+- Use a cohesive pixel art environment as the website background.
+- Include natural scenery such as forests, grass, flowers, trees, and Pokémon-themed buildings.
+- Use subtle environmental details to create an immersive RPG atmosphere.
+- Ensure the background does not interfere with content readability.
+- Use appropriate overlays or translucent panels where necessary.
+- Avoid excessive visual clutter.
+
+The environment should feel consistent across every page.
+
+## 3. Navigation Bar
+
+Redesign the navigation bar as a Pokémon RPG-style menu.
+
+Navigation items:
+- Dashboard
+- Team Builder
+- Analysis
+- AI Advisor
+- Saved Teams
+- Settings
+
+Requirements:
+- Dark blue pixel-style navigation container.
+- Pixel-inspired icons for each navigation item.
+- Clearly distinguish the active page.
+- Use yellow or gold highlights for active navigation.
+- Add subtle hover and click feedback.
+- Maintain consistent navigation across all pages.
+
+## 4. Main UI Components
+
+Redesign all major interface components.
+
+### Panels and Cards
+- Blue pixel-style borders.
+- Subtle layered shadows.
+- Light-colored content backgrounds.
+- Consistent corner and border treatment.
+- Clear visual hierarchy.
+
+### Buttons
+Create a consistent button design system:
+- Primary: Pokémon blue.
+- Secondary: Light blue or white.
+- Important actions: Pokémon yellow/gold.
+- Destructive actions: Red.
+- Consistent hover, active, disabled, and loading states.
+
+### Inputs and Selectors
+- Pixel-inspired borders.
+- Consistent heights and spacing.
+- Clear focus indicators.
+- Readable text and dropdown options.
+- Avoid overly decorative controls that reduce usability.
+
+### Typography
+Use a suitable pixel-inspired font for headings and selected UI labels.
+
+Keep body text highly readable. Do not force pixel fonts onto long descriptions or dense data.
+
+## 5. Team Builder Redesign
+
+The Team Builder is the primary feature and deserves the most attention.
+
+Preserve all existing functionality while redesigning its interface.
+
+### Create Team Section
+- Team name input.
+- Battle format selector.
+- Ruleset selector.
+- Create button.
+- AI Architect button.
+
+Present these controls in a polished RPG-style panel.
+
+### Saved Teams Section
+- Display saved teams as individual pixel-style list items.
+- Highlight the currently selected team.
+- Provide clear visual feedback when selecting a team.
+- Preserve all existing team management functionality.
+
+### Team Slots Section
+Redesign Pokémon slots into individual RPG-style cards.
+
+Each slot must support the existing functionality:
+- Pokémon selection.
+- Pokémon sprite.
+- Pokémon name and Pokédex identifier.
+- Ability selection.
+- Held item selection.
+- Move selection.
+- Item Advice.
+- Moveset Advice.
+
+Requirements:
+- Use a consistent card layout.
+- Display Pokémon sprites prominently.
+- Make all dropdowns visually consistent.
+- Use clear slot numbering.
+- Support all six Pokémon slots.
+- Maintain a responsive grid layout.
+
+### Team Actions
+Redesign the following actions:
+- Save
+- Validate
+- Analyze
+- Pokémon Advice
+
+Make important actions visually prominent without overwhelming the interface.
+
+## 6. Redesign Every Application Page
+
+Apply the same design language throughout the entire application.
+
+Do not redesign only the Team Builder page.
+
+### Dashboard
+- Pokémon RPG-style dashboard.
+- Attractive summary cards.
+- Team statistics and useful overview information.
+- Consistent pixel art visual identity.
+
+### Team Builder
+- Fully redesigned team creation and editing interface.
+- Prioritize usability and Pokémon team management.
+
+### Analysis
+- Pixel-style data presentation.
+- Readable charts, statistics, and analysis results.
+- Clear separation between different analytical sections.
+
+### AI Advisor
+- Pokémon-themed AI assistant interface.
+- RPG-style conversation panels.
+- Clearly distinguish user messages, AI responses, and recommendations.
+- Maintain readability for long AI responses.
+
+### Saved Teams
+- Attractive team collection interface.
+- Pokémon sprite previews.
+- Team summaries and management actions.
+
+### Settings
+- Consistent RPG-style settings panels.
+- Clear form controls and organized categories.
+
+## 7. Pixel Art Assets
+
+Use high-quality pixel art assets where appropriate.
+
+Recommended assets:
+- Pokémon-inspired environmental backgrounds.
+- Pokémon sprites.
+- Poké Ball icons.
+- Pixel-style UI icons.
+- Decorative RPG elements.
+
+Asset guidelines:
+- Prioritize existing project assets and APIs.
+- Reuse existing Pokémon sprite sources.
+- Maintain consistent sprite rendering.
+- Use crisp pixel rendering where appropriate.
+- Avoid blurry or stretched pixel art.
+- Avoid excessive decorative assets.
+
+Do not replace actual Pokémon data or sprites with AI-generated approximations.
+
+## 8. UX & Responsive Design
+
+The redesigned application must remain practical and functional.
+
+Requirements:
+- Desktop-first layout.
+- Responsive tablet and mobile layouts.
+- Consistent spacing and alignment.
+- No horizontal overflow.
+- Proper content hierarchy.
+- Accessible text contrast.
+- Clear interaction states.
+- Smooth but subtle transitions.
+- Avoid unnecessary animations.
+
+Pixel art aesthetics must never compromise usability.
+
+## 9. Technical Constraints
+
+IMPORTANT: Preserve the existing application architecture and functionality.
+
+Before making changes:
+1. Inspect the existing project structure.
+2. Identify the current frontend framework and styling system.
+3. Review existing components and page layouts.
+4. Identify existing API integrations and data flows.
+5. Understand the current Pokémon selection, team management, and AI features.
+
+Implementation rules:
+- Reuse existing components and logic wherever practical.
+- Refactor UI components when necessary.
+- Preserve all existing API endpoints and request/response contracts.
+- Preserve database integration.
+- Preserve authentication and authorization.
+- Preserve team creation, editing, saving, loading, and deletion.
+- Preserve Pokémon, ability, item, and move selection logic.
+- Preserve AI Advisor and analysis functionality.
+- Do not introduce mock data in place of real application data.
+- Do not remove existing features.
+- Do not break existing functionality to achieve the visual redesign.
+
+Avoid unnecessary dependencies.
+
+## 10. Quality Assurance
+
+After implementation, verify:
+
+- Every application page follows the new design system.
+- All navigation links work.
+- All existing buttons remain functional.
+- Pokémon selection works correctly.
+- Ability, item, and move selectors work correctly.
+- Team saving and loading work correctly.
+- AI features remain operational.
+- Responsive layouts work correctly.
+- No major visual inconsistencies remain.
+- No console errors or broken components are introduced.
+
+## 11. Final Design Standard
+
+The final result should combine:
+
+- Pokémon 16-bit RPG nostalgia.
+- Modern Nintendo-inspired game UI.
+- Professional web application usability.
+- Consistent pixel art visual identity.
+- Clean and readable information architecture.
+
+**The most important requirement:**
+
+Make the entire application feel like a real Pokémon RPG companion application, not a generic web dashboard with a Pokémon theme.
+
+Use the supplied reference image as the visual foundation, but improve the layout, spacing, consistency, responsiveness, and overall polish wherever necessary.
+
+Implement the redesign directly in the existing project. Do not stop after producing a design proposal or mockup.

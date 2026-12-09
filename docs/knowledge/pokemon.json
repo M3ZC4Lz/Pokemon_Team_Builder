@@ -1,0 +1,6671 @@
+[
+ {
+  "id": "0003-01",
+  "dex": 3,
+  "name": "Venusaur",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "poison",
+  "base": {
+   "hp": 80,
+   "atk": 82,
+   "def": 83,
+   "spa": 100,
+   "spd": 100,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0003-02",
+  "dex": 3,
+  "name": "Mega Venusaur",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0003-01",
+  "type1": "grass",
+  "type2": "poison",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0006-01",
+  "dex": 6,
+  "name": "Charizard",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "flying",
+  "base": {
+   "hp": 78,
+   "atk": 84,
+   "def": 78,
+   "spa": 109,
+   "spd": 85,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0006-02",
+  "dex": 6,
+  "name": "Mega Charizard X",
+  "form": "Mega Charizard X",
+  "mega": true,
+  "megaOf": "0006-01",
+  "type1": "fire",
+  "type2": "dragon",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0006-03",
+  "dex": 6,
+  "name": "Mega Charizard Y",
+  "form": "Mega Charizard Y",
+  "mega": true,
+  "megaOf": "0006-01",
+  "type1": "fire",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0009-01",
+  "dex": 9,
+  "name": "Blastoise",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 79,
+   "atk": 83,
+   "def": 100,
+   "spa": 85,
+   "spd": 105,
+   "spe": 78
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0009-02",
+  "dex": 9,
+  "name": "Mega Blastoise",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0009-01",
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0015-01",
+  "dex": 15,
+  "name": "Beedrill",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "poison",
+  "base": {
+   "hp": 65,
+   "atk": 90,
+   "def": 40,
+   "spa": 45,
+   "spd": 80,
+   "spe": 75
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0015-02",
+  "dex": 15,
+  "name": "Mega Beedrill",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0015-01",
+  "type1": "bug",
+  "type2": "poison",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0018-01",
+  "dex": 18,
+  "name": "Pidgeot",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "flying",
+  "base": {
+   "hp": 83,
+   "atk": 80,
+   "def": 75,
+   "spa": 70,
+   "spd": 70,
+   "spe": 101
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0018-02",
+  "dex": 18,
+  "name": "Mega Pidgeot",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0018-01",
+  "type1": "normal",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0024-01",
+  "dex": 24,
+  "name": "Arbok",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": null,
+  "base": {
+   "hp": 60,
+   "atk": 95,
+   "def": 69,
+   "spa": 65,
+   "spd": 79,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0025-01",
+  "dex": 25,
+  "name": "Pikachu",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 35,
+   "atk": 55,
+   "def": 40,
+   "spa": 50,
+   "spd": 50,
+   "spe": 90
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0026-01",
+  "dex": 26,
+  "name": "Raichu",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 60,
+   "atk": 90,
+   "def": 55,
+   "spa": 90,
+   "spd": 80,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0026-02",
+  "dex": 26,
+  "name": "Mega Raichu X",
+  "form": "Mega Raichu X",
+  "mega": true,
+  "megaOf": "0026-01",
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0026-03",
+  "dex": 26,
+  "name": "Mega Raichu Y",
+  "form": "Mega Raichu Y",
+  "mega": true,
+  "megaOf": "0026-01",
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0026-04",
+  "dex": 26,
+  "name": "Raichu",
+  "form": "Alola",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": "psychic",
+  "base": {
+   "hp": 60,
+   "atk": 90,
+   "def": 55,
+   "spa": 90,
+   "spd": 80,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0036-01",
+  "dex": 36,
+  "name": "Clefable",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fairy",
+  "type2": null,
+  "base": {
+   "hp": 95,
+   "atk": 70,
+   "def": 73,
+   "spa": 95,
+   "spd": 90,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0036-02",
+  "dex": 36,
+  "name": "Mega Clefable",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0036-01",
+  "type1": "fairy",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0038-01",
+  "dex": 38,
+  "name": "Ninetales",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": null,
+  "base": {
+   "hp": 73,
+   "atk": 76,
+   "def": 75,
+   "spa": 81,
+   "spd": 100,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0038-02",
+  "dex": 38,
+  "name": "Ninetales",
+  "form": "Alola",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": "fairy",
+  "base": {
+   "hp": 73,
+   "atk": 76,
+   "def": 75,
+   "spa": 81,
+   "spd": 100,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0040-01",
+  "dex": 40,
+  "name": "Wigglytuff",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "fairy",
+  "base": {
+   "hp": 140,
+   "atk": 70,
+   "def": 45,
+   "spa": 85,
+   "spd": 50,
+   "spe": 45
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0045-01",
+  "dex": 45,
+  "name": "Vileplume",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "poison",
+  "base": {
+   "hp": 75,
+   "atk": 80,
+   "def": 85,
+   "spa": 110,
+   "spd": 90,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0053-01",
+  "dex": 53,
+  "name": "Persian",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 70,
+   "def": 60,
+   "spa": 65,
+   "spd": 65,
+   "spe": 115
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0053-02",
+  "dex": 53,
+  "name": "Persian",
+  "form": "Alola",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 70,
+   "def": 60,
+   "spa": 65,
+   "spd": 65,
+   "spe": 115
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0059-01",
+  "dex": 59,
+  "name": "Arcanine",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": null,
+  "base": {
+   "hp": 90,
+   "atk": 110,
+   "def": 80,
+   "spa": 100,
+   "spd": 80,
+   "spe": 95
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0059-02",
+  "dex": 59,
+  "name": "Arcanine",
+  "form": "Hisui",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "rock",
+  "base": {
+   "hp": 90,
+   "atk": 110,
+   "def": 80,
+   "spa": 100,
+   "spd": 80,
+   "spe": 95
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0065-01",
+  "dex": 65,
+  "name": "Alakazam",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": 55,
+   "atk": 50,
+   "def": 45,
+   "spa": 135,
+   "spd": 95,
+   "spe": 120
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0065-02",
+  "dex": 65,
+  "name": "Mega Alakazam",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0065-01",
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0068-01",
+  "dex": 68,
+  "name": "Machamp",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": null,
+  "base": {
+   "hp": 90,
+   "atk": 130,
+   "def": 80,
+   "spa": 65,
+   "spd": 85,
+   "spe": 55
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0071-01",
+  "dex": 71,
+  "name": "Victreebel",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "poison",
+  "base": {
+   "hp": 80,
+   "atk": 105,
+   "def": 65,
+   "spa": 100,
+   "spd": 70,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0071-02",
+  "dex": 71,
+  "name": "Mega Victreebel",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0071-01",
+  "type1": "grass",
+  "type2": "poison",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0080-01",
+  "dex": 80,
+  "name": "Slowbro",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "psychic",
+  "base": {
+   "hp": 95,
+   "atk": 75,
+   "def": 110,
+   "spa": 100,
+   "spd": 80,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0080-02",
+  "dex": 80,
+  "name": "Mega Slowbro",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0080-01",
+  "type1": "water",
+  "type2": "psychic",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0080-03",
+  "dex": 80,
+  "name": "Slowbro",
+  "form": "Galar",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": "psychic",
+  "base": {
+   "hp": 95,
+   "atk": 75,
+   "def": 110,
+   "spa": 100,
+   "spd": 80,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0094-01",
+  "dex": 94,
+  "name": "Gengar",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": "poison",
+  "base": {
+   "hp": 60,
+   "atk": 65,
+   "def": 60,
+   "spa": 130,
+   "spd": 75,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0094-02",
+  "dex": 94,
+  "name": "Mega Gengar",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0094-01",
+  "type1": "ghost",
+  "type2": "poison",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0115-01",
+  "dex": 115,
+  "name": "Kangaskhan",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 105,
+   "atk": 95,
+   "def": 80,
+   "spa": 40,
+   "spd": 80,
+   "spe": 90
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0115-02",
+  "dex": 115,
+  "name": "Mega Kangaskhan",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0115-01",
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0121-01",
+  "dex": 121,
+  "name": "Starmie",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "psychic",
+  "base": {
+   "hp": 60,
+   "atk": 75,
+   "def": 85,
+   "spa": 100,
+   "spd": 85,
+   "spe": 115
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0121-02",
+  "dex": 121,
+  "name": "Mega Starmie",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0121-01",
+  "type1": "water",
+  "type2": "psychic",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0127-01",
+  "dex": 127,
+  "name": "Pinsir",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 125,
+   "def": 100,
+   "spa": 55,
+   "spd": 70,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0127-02",
+  "dex": 127,
+  "name": "Mega Pinsir",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0127-01",
+  "type1": "bug",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0128-01",
+  "dex": 128,
+  "name": "Tauros",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 75,
+   "atk": 100,
+   "def": 95,
+   "spa": 40,
+   "spd": 70,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0128-02",
+  "dex": 128,
+  "name": "Tauros",
+  "form": "Paldea",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": null,
+  "base": {
+   "hp": 75,
+   "atk": 100,
+   "def": 95,
+   "spa": 40,
+   "spd": 70,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0130-01",
+  "dex": 130,
+  "name": "Gyarados",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "flying",
+  "base": {
+   "hp": 95,
+   "atk": 125,
+   "def": 79,
+   "spa": 60,
+   "spd": 100,
+   "spe": 81
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0130-02",
+  "dex": 130,
+  "name": "Mega Gyarados",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0130-01",
+  "type1": "water",
+  "type2": "dark",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0132-01",
+  "dex": 132,
+  "name": "Ditto",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 48,
+   "atk": 48,
+   "def": 48,
+   "spa": 48,
+   "spd": 48,
+   "spe": 48
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0134-01",
+  "dex": 134,
+  "name": "Vaporeon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 130,
+   "atk": 65,
+   "def": 60,
+   "spa": 110,
+   "spd": 95,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0135-01",
+  "dex": 135,
+  "name": "Jolteon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 65,
+   "def": 60,
+   "spa": 110,
+   "spd": 95,
+   "spe": 130
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0136-01",
+  "dex": 136,
+  "name": "Flareon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 130,
+   "def": 60,
+   "spa": 95,
+   "spd": 110,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0142-01",
+  "dex": 142,
+  "name": "Aerodactyl",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": "flying",
+  "base": {
+   "hp": 80,
+   "atk": 105,
+   "def": 65,
+   "spa": 60,
+   "spd": 75,
+   "spe": 130
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0142-02",
+  "dex": 142,
+  "name": "Mega Aerodactyl",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0142-01",
+  "type1": "rock",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0143-01",
+  "dex": 143,
+  "name": "Snorlax",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 160,
+   "atk": 110,
+   "def": 65,
+   "spa": 65,
+   "spd": 110,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0149-01",
+  "dex": 149,
+  "name": "Dragonite",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "flying",
+  "base": {
+   "hp": 91,
+   "atk": 134,
+   "def": 95,
+   "spa": 100,
+   "spd": 100,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0149-02",
+  "dex": 149,
+  "name": "Mega Dragonite",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0149-01",
+  "type1": "dragon",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0154-01",
+  "dex": 154,
+  "name": "Meganium",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 82,
+   "def": 100,
+   "spa": 83,
+   "spd": 100,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0154-02",
+  "dex": 154,
+  "name": "Mega Meganium",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0154-01",
+  "type1": "grass",
+  "type2": "fairy",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0157-01",
+  "dex": 157,
+  "name": "Typhlosion",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": null,
+  "base": {
+   "hp": 78,
+   "atk": 84,
+   "def": 78,
+   "spa": 109,
+   "spd": 85,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0157-02",
+  "dex": 157,
+  "name": "Typhlosion",
+  "form": "Hisui",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "ghost",
+  "base": {
+   "hp": 78,
+   "atk": 84,
+   "def": 78,
+   "spa": 109,
+   "spd": 85,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0160-01",
+  "dex": 160,
+  "name": "Feraligatr",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 85,
+   "atk": 105,
+   "def": 100,
+   "spa": 79,
+   "spd": 83,
+   "spe": 78
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0160-02",
+  "dex": 160,
+  "name": "Mega Feraligatr",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0160-01",
+  "type1": "water",
+  "type2": "dragon",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0168-01",
+  "dex": 168,
+  "name": "Ariados",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "poison",
+  "base": {
+   "hp": 70,
+   "atk": 90,
+   "def": 70,
+   "spa": 60,
+   "spd": 70,
+   "spe": 40
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0181-01",
+  "dex": 181,
+  "name": "Ampharos",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 90,
+   "atk": 75,
+   "def": 85,
+   "spa": 115,
+   "spd": 90,
+   "spe": 55
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0181-02",
+  "dex": 181,
+  "name": "Mega Ampharos",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0181-01",
+  "type1": "electric",
+  "type2": "dragon",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0184-01",
+  "dex": 184,
+  "name": "Azumarill",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "fairy",
+  "base": {
+   "hp": 100,
+   "atk": 50,
+   "def": 80,
+   "spa": 60,
+   "spd": 80,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0186-01",
+  "dex": 186,
+  "name": "Politoed",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 90,
+   "atk": 75,
+   "def": 75,
+   "spa": 90,
+   "spd": 100,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0196-01",
+  "dex": 196,
+  "name": "Espeon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 65,
+   "def": 60,
+   "spa": 130,
+   "spd": 95,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0197-01",
+  "dex": 197,
+  "name": "Umbreon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": null,
+  "base": {
+   "hp": 95,
+   "atk": 65,
+   "def": 110,
+   "spa": 60,
+   "spd": 130,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0199-01",
+  "dex": 199,
+  "name": "Slowking",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "psychic",
+  "base": {
+   "hp": 95,
+   "atk": 75,
+   "def": 80,
+   "spa": 100,
+   "spd": 110,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0199-02",
+  "dex": 199,
+  "name": "Slowking",
+  "form": "Galar",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": "psychic",
+  "base": {
+   "hp": 95,
+   "atk": 75,
+   "def": 80,
+   "spa": 100,
+   "spd": 110,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0205-01",
+  "dex": 205,
+  "name": "Forretress",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "steel",
+  "base": {
+   "hp": 75,
+   "atk": 90,
+   "def": 140,
+   "spa": 60,
+   "spd": 60,
+   "spe": 40
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0208-01",
+  "dex": 208,
+  "name": "Steelix",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "ground",
+  "base": {
+   "hp": 75,
+   "atk": 85,
+   "def": 200,
+   "spa": 55,
+   "spd": 65,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0208-02",
+  "dex": 208,
+  "name": "Mega Steelix",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0208-01",
+  "type1": "steel",
+  "type2": "ground",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0211-01",
+  "dex": 211,
+  "name": "Qwilfish",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "poison",
+  "base": {
+   "hp": 65,
+   "atk": 95,
+   "def": 85,
+   "spa": 55,
+   "spd": 55,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0212-01",
+  "dex": 212,
+  "name": "Scizor",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "steel",
+  "base": {
+   "hp": 70,
+   "atk": 130,
+   "def": 100,
+   "spa": 55,
+   "spd": 80,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0212-02",
+  "dex": 212,
+  "name": "Mega Scizor",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0212-01",
+  "type1": "bug",
+  "type2": "steel",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0214-01",
+  "dex": 214,
+  "name": "Heracross",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "fighting",
+  "base": {
+   "hp": 80,
+   "atk": 125,
+   "def": 75,
+   "spa": 40,
+   "spd": 95,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0214-02",
+  "dex": 214,
+  "name": "Mega Heracross",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0214-01",
+  "type1": "bug",
+  "type2": "fighting",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0227-01",
+  "dex": 227,
+  "name": "Skarmory",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "flying",
+  "base": {
+   "hp": 65,
+   "atk": 80,
+   "def": 140,
+   "spa": 40,
+   "spd": 70,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0227-02",
+  "dex": 227,
+  "name": "Mega Skarmory",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0227-01",
+  "type1": "steel",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0229-01",
+  "dex": 229,
+  "name": "Houndoom",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": "fire",
+  "base": {
+   "hp": 75,
+   "atk": 90,
+   "def": 50,
+   "spa": 110,
+   "spd": 80,
+   "spe": 95
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0229-02",
+  "dex": 229,
+  "name": "Mega Houndoom",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0229-01",
+  "type1": "dark",
+  "type2": "fire",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0248-01",
+  "dex": 248,
+  "name": "Tyranitar",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": "dark",
+  "base": {
+   "hp": 100,
+   "atk": 134,
+   "def": 110,
+   "spa": 95,
+   "spd": 100,
+   "spe": 61
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0248-02",
+  "dex": 248,
+  "name": "Mega Tyranitar",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0248-01",
+  "type1": "rock",
+  "type2": "dark",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0254-01",
+  "dex": 254,
+  "name": "Sceptile",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": null,
+  "base": {
+   "hp": 70,
+   "atk": 85,
+   "def": 65,
+   "spa": 105,
+   "spd": 85,
+   "spe": 120
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0254-02",
+  "dex": 254,
+  "name": "Mega Sceptile",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0254-01",
+  "type1": "grass",
+  "type2": "dragon",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0257-01",
+  "dex": 257,
+  "name": "Blaziken",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "fighting",
+  "base": {
+   "hp": 80,
+   "atk": 120,
+   "def": 70,
+   "spa": 110,
+   "spd": 70,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0257-02",
+  "dex": 257,
+  "name": "Mega Blaziken",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0257-01",
+  "type1": "fire",
+  "type2": "fighting",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0260-01",
+  "dex": 260,
+  "name": "Swampert",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "ground",
+  "base": {
+   "hp": 100,
+   "atk": 110,
+   "def": 90,
+   "spa": 85,
+   "spd": 90,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0260-02",
+  "dex": 260,
+  "name": "Mega Swampert",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0260-01",
+  "type1": "water",
+  "type2": "ground",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0279-01",
+  "dex": 279,
+  "name": "Pelipper",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "flying",
+  "base": {
+   "hp": 60,
+   "atk": 50,
+   "def": 100,
+   "spa": 95,
+   "spd": 70,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0282-01",
+  "dex": 282,
+  "name": "Gardevoir",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": "fairy",
+  "base": {
+   "hp": 68,
+   "atk": 65,
+   "def": 65,
+   "spa": 125,
+   "spd": 115,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0282-02",
+  "dex": 282,
+  "name": "Mega Gardevoir",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0282-01",
+  "type1": "psychic",
+  "type2": "fairy",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0302-01",
+  "dex": 302,
+  "name": "Sableye",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": "ghost",
+  "base": {
+   "hp": 50,
+   "atk": 75,
+   "def": 75,
+   "spa": 65,
+   "spd": 65,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0302-02",
+  "dex": 302,
+  "name": "Mega Sableye",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0302-01",
+  "type1": "dark",
+  "type2": "ghost",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0303-01",
+  "dex": 303,
+  "name": "Mawile",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "fairy",
+  "base": {
+   "hp": 50,
+   "atk": 85,
+   "def": 85,
+   "spa": 55,
+   "spd": 55,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0303-02",
+  "dex": 303,
+  "name": "Mega Mawile",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0303-01",
+  "type1": "steel",
+  "type2": "fairy",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0306-01",
+  "dex": 306,
+  "name": "Aggron",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "rock",
+  "base": {
+   "hp": 70,
+   "atk": 110,
+   "def": 180,
+   "spa": 60,
+   "spd": 60,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0306-02",
+  "dex": 306,
+  "name": "Mega Aggron",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0306-01",
+  "type1": "steel",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0308-01",
+  "dex": 308,
+  "name": "Medicham",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": "psychic",
+  "base": {
+   "hp": 60,
+   "atk": 60,
+   "def": 75,
+   "spa": 60,
+   "spd": 75,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0308-02",
+  "dex": 308,
+  "name": "Mega Medicham",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0308-01",
+  "type1": "fighting",
+  "type2": "psychic",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0310-01",
+  "dex": 310,
+  "name": "Manectric",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 70,
+   "atk": 75,
+   "def": 60,
+   "spa": 105,
+   "spd": 60,
+   "spe": 105
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0310-02",
+  "dex": 310,
+  "name": "Mega Manectric",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0310-01",
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0317-01",
+  "dex": 317,
+  "name": "Swalot",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": null,
+  "base": {
+   "hp": 100,
+   "atk": 73,
+   "def": 83,
+   "spa": 73,
+   "spd": 83,
+   "spe": 55
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0319-01",
+  "dex": 319,
+  "name": "Sharpedo",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "dark",
+  "base": {
+   "hp": 70,
+   "atk": 120,
+   "def": 40,
+   "spa": 95,
+   "spd": 40,
+   "spe": 95
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0319-02",
+  "dex": 319,
+  "name": "Mega Sharpedo",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0319-01",
+  "type1": "water",
+  "type2": "dark",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0323-01",
+  "dex": 323,
+  "name": "Camerupt",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "ground",
+  "base": {
+   "hp": 70,
+   "atk": 100,
+   "def": 70,
+   "spa": 105,
+   "spd": 75,
+   "spe": 40
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0323-02",
+  "dex": 323,
+  "name": "Mega Camerupt",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0323-01",
+  "type1": "fire",
+  "type2": "ground",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0324-01",
+  "dex": 324,
+  "name": "Torkoal",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": null,
+  "base": {
+   "hp": 70,
+   "atk": 85,
+   "def": 140,
+   "spa": 85,
+   "spd": 70,
+   "spe": 20
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0326-01",
+  "dex": 326,
+  "name": "Grumpig",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 45,
+   "def": 65,
+   "spa": 90,
+   "spd": 110,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0330-01",
+  "dex": 330,
+  "name": "Flygon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": "dragon",
+  "base": {
+   "hp": 80,
+   "atk": 100,
+   "def": 80,
+   "spa": 80,
+   "spd": 80,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0334-01",
+  "dex": 334,
+  "name": "Altaria",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "flying",
+  "base": {
+   "hp": 75,
+   "atk": 70,
+   "def": 90,
+   "spa": 70,
+   "spd": 105,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0334-02",
+  "dex": 334,
+  "name": "Mega Altaria",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0334-01",
+  "type1": "dragon",
+  "type2": "fairy",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0335-01",
+  "dex": 335,
+  "name": "Zangoose",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 73,
+   "atk": 115,
+   "def": 60,
+   "spa": 60,
+   "spd": 60,
+   "spe": 90
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0336-01",
+  "dex": 336,
+  "name": "Seviper",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": null,
+  "base": {
+   "hp": 73,
+   "atk": 100,
+   "def": 60,
+   "spa": 100,
+   "spd": 60,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0350-01",
+  "dex": 350,
+  "name": "Milotic",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 95,
+   "atk": 60,
+   "def": 79,
+   "spa": 100,
+   "spd": 125,
+   "spe": 81
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0351-01",
+  "dex": 351,
+  "name": "Castform",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 70,
+   "atk": 70,
+   "def": 70,
+   "spa": 70,
+   "spd": 70,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0352-01",
+  "dex": 352,
+  "name": "Kecleon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 60,
+   "atk": 90,
+   "def": 70,
+   "spa": 60,
+   "spd": 120,
+   "spe": 40
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0354-01",
+  "dex": 354,
+  "name": "Banette",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": null,
+  "base": {
+   "hp": 64,
+   "atk": 115,
+   "def": 65,
+   "spa": 83,
+   "spd": 63,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0354-02",
+  "dex": 354,
+  "name": "Mega Banette",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0354-01",
+  "type1": "ghost",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0358-01",
+  "dex": 358,
+  "name": "Chimecho",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": 75,
+   "atk": 50,
+   "def": 80,
+   "spa": 95,
+   "spd": 90,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0358-02",
+  "dex": 358,
+  "name": "Mega Chimecho",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0358-01",
+  "type1": "psychic",
+  "type2": "steel",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0359-01",
+  "dex": 359,
+  "name": "Absol",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 130,
+   "def": 60,
+   "spa": 75,
+   "spd": 60,
+   "spe": 75
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0359-02",
+  "dex": 359,
+  "name": "Mega Absol",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0359-01",
+  "type1": "dark",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0359-03",
+  "dex": 359,
+  "name": "Mega Absol Z",
+  "form": "Mega Absol Z",
+  "mega": true,
+  "megaOf": "0359-01",
+  "type1": "dark",
+  "type2": "ghost",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0362-01",
+  "dex": 362,
+  "name": "Glalie",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 80,
+   "def": 80,
+   "spa": 80,
+   "spd": 80,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0362-02",
+  "dex": 362,
+  "name": "Mega Glalie",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0362-01",
+  "type1": "ice",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0373-01",
+  "dex": 373,
+  "name": "Salamence",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "flying",
+  "base": {
+   "hp": 95,
+   "atk": 135,
+   "def": 80,
+   "spa": 110,
+   "spd": 80,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0373-02",
+  "dex": 373,
+  "name": "Mega Salamence",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0373-01",
+  "type1": "dragon",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0376-01",
+  "dex": 376,
+  "name": "Metagross",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "psychic",
+  "base": {
+   "hp": 80,
+   "atk": 135,
+   "def": 130,
+   "spa": 95,
+   "spd": 90,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0376-02",
+  "dex": 376,
+  "name": "Mega Metagross",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0376-01",
+  "type1": "steel",
+  "type2": "psychic",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0377-01",
+  "dex": 377,
+  "name": "Regirock",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 100,
+   "def": 200,
+   "spa": 50,
+   "spd": 100,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0378-01",
+  "dex": 378,
+  "name": "Regice",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 50,
+   "def": 100,
+   "spa": 100,
+   "spd": 200,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0379-01",
+  "dex": 379,
+  "name": "Registeel",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 75,
+   "def": 150,
+   "spa": 75,
+   "spd": 150,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0380-01",
+  "dex": 380,
+  "name": "Latias",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "psychic",
+  "base": {
+   "hp": 80,
+   "atk": 80,
+   "def": 90,
+   "spa": 110,
+   "spd": 130,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0380-02",
+  "dex": 380,
+  "name": "Mega Latias",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0380-01",
+  "type1": "dragon",
+  "type2": "psychic",
+  "base": {
+   "hp": 80,
+   "atk": 100,
+   "def": 120,
+   "spa": 140,
+   "spd": 150,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0381-01",
+  "dex": 381,
+  "name": "Latios",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "psychic",
+  "base": {
+   "hp": 80,
+   "atk": 90,
+   "def": 80,
+   "spa": 130,
+   "spd": 110,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0381-02",
+  "dex": 381,
+  "name": "Mega Latios",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0381-01",
+  "type1": "dragon",
+  "type2": "psychic",
+  "base": {
+   "hp": 80,
+   "atk": 130,
+   "def": 100,
+   "spa": 160,
+   "spd": 120,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0389-01",
+  "dex": 389,
+  "name": "Torterra",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "ground",
+  "base": {
+   "hp": 95,
+   "atk": 109,
+   "def": 105,
+   "spa": 75,
+   "spd": 85,
+   "spe": 56
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0392-01",
+  "dex": 392,
+  "name": "Infernape",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "fighting",
+  "base": {
+   "hp": 76,
+   "atk": 104,
+   "def": 71,
+   "spa": 104,
+   "spd": 71,
+   "spe": 108
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0395-01",
+  "dex": 395,
+  "name": "Empoleon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "steel",
+  "base": {
+   "hp": 84,
+   "atk": 86,
+   "def": 88,
+   "spa": 111,
+   "spd": 101,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0398-01",
+  "dex": 398,
+  "name": "Staraptor",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "flying",
+  "base": {
+   "hp": 85,
+   "atk": 120,
+   "def": 70,
+   "spa": 50,
+   "spd": 60,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0398-02",
+  "dex": 398,
+  "name": "Mega Staraptor",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0398-01",
+  "type1": "fighting",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0405-01",
+  "dex": 405,
+  "name": "Luxray",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 120,
+   "def": 79,
+   "spa": 95,
+   "spd": 79,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0407-01",
+  "dex": 407,
+  "name": "Roserade",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "poison",
+  "base": {
+   "hp": 60,
+   "atk": 70,
+   "def": 65,
+   "spa": 125,
+   "spd": 105,
+   "spe": 90
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0409-01",
+  "dex": 409,
+  "name": "Rampardos",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": null,
+  "base": {
+   "hp": 97,
+   "atk": 165,
+   "def": 60,
+   "spa": 65,
+   "spd": 50,
+   "spe": 58
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0411-01",
+  "dex": 411,
+  "name": "Bastiodon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": "steel",
+  "base": {
+   "hp": 60,
+   "atk": 52,
+   "def": 168,
+   "spa": 47,
+   "spd": 138,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0428-01",
+  "dex": 428,
+  "name": "Lopunny",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 76,
+   "def": 84,
+   "spa": 54,
+   "spd": 96,
+   "spe": 105
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0428-02",
+  "dex": 428,
+  "name": "Mega Lopunny",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0428-01",
+  "type1": "normal",
+  "type2": "fighting",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0442-01",
+  "dex": 442,
+  "name": "Spiritomb",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": "dark",
+  "base": {
+   "hp": 50,
+   "atk": 92,
+   "def": 108,
+   "spa": 92,
+   "spd": 108,
+   "spe": 35
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0445-01",
+  "dex": 445,
+  "name": "Garchomp",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "ground",
+  "base": {
+   "hp": 108,
+   "atk": 130,
+   "def": 95,
+   "spa": 80,
+   "spd": 85,
+   "spe": 102
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0445-02",
+  "dex": 445,
+  "name": "Mega Garchomp",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0445-01",
+  "type1": "dragon",
+  "type2": "ground",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0445-03",
+  "dex": 445,
+  "name": "Mega Garchomp Z",
+  "form": "Mega Garchomp Z",
+  "mega": true,
+  "megaOf": "0445-01",
+  "type1": "dragon",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0448-01",
+  "dex": 448,
+  "name": "Lucario",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": "steel",
+  "base": {
+   "hp": 70,
+   "atk": 110,
+   "def": 70,
+   "spa": 115,
+   "spd": 70,
+   "spe": 90
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0448-02",
+  "dex": 448,
+  "name": "Mega Lucario",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0448-01",
+  "type1": "fighting",
+  "type2": "steel",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0448-03",
+  "dex": 448,
+  "name": "Mega Lucario Z",
+  "form": "Mega Lucario Z",
+  "mega": true,
+  "megaOf": "0448-01",
+  "type1": "fighting",
+  "type2": "steel",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0450-01",
+  "dex": 450,
+  "name": "Hippowdon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": null,
+  "base": {
+   "hp": 108,
+   "atk": 112,
+   "def": 118,
+   "spa": 68,
+   "spd": 72,
+   "spe": 47
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0454-01",
+  "dex": 454,
+  "name": "Toxicroak",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": "fighting",
+  "base": {
+   "hp": 83,
+   "atk": 106,
+   "def": 65,
+   "spa": 86,
+   "spd": 65,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0460-01",
+  "dex": 460,
+  "name": "Abomasnow",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "ice",
+  "base": {
+   "hp": 90,
+   "atk": 92,
+   "def": 75,
+   "spa": 92,
+   "spd": 85,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0460-02",
+  "dex": 460,
+  "name": "Mega Abomasnow",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0460-01",
+  "type1": "grass",
+  "type2": "ice",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0461-01",
+  "dex": 461,
+  "name": "Weavile",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": "ice",
+  "base": {
+   "hp": 70,
+   "atk": 120,
+   "def": 65,
+   "spa": 45,
+   "spd": 85,
+   "spe": 125
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0464-01",
+  "dex": 464,
+  "name": "Rhyperior",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": "rock",
+  "base": {
+   "hp": 115,
+   "atk": 140,
+   "def": 130,
+   "spa": 55,
+   "spd": 55,
+   "spe": 40
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0470-01",
+  "dex": 470,
+  "name": "Leafeon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 110,
+   "def": 130,
+   "spa": 60,
+   "spd": 65,
+   "spe": 95
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0471-01",
+  "dex": 471,
+  "name": "Glaceon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 60,
+   "def": 110,
+   "spa": 130,
+   "spd": 95,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0472-01",
+  "dex": 472,
+  "name": "Gliscor",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": "flying",
+  "base": {
+   "hp": 75,
+   "atk": 95,
+   "def": 125,
+   "spa": 45,
+   "spd": 75,
+   "spe": 95
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0473-01",
+  "dex": 473,
+  "name": "Mamoswine",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": "ground",
+  "base": {
+   "hp": 110,
+   "atk": 130,
+   "def": 80,
+   "spa": 70,
+   "spd": 60,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0474-01",
+  "dex": 474,
+  "name": "Porygon-Z",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 85,
+   "atk": 80,
+   "def": 70,
+   "spa": 135,
+   "spd": 75,
+   "spe": 90
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0475-01",
+  "dex": 475,
+  "name": "Gallade",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": "fighting",
+  "base": {
+   "hp": 68,
+   "atk": 125,
+   "def": 65,
+   "spa": 65,
+   "spd": 115,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0475-02",
+  "dex": 475,
+  "name": "Mega Gallade",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0475-01",
+  "type1": "psychic",
+  "type2": "fighting",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0478-01",
+  "dex": 478,
+  "name": "Froslass",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": "ghost",
+  "base": {
+   "hp": 70,
+   "atk": 80,
+   "def": 70,
+   "spa": 80,
+   "spd": 70,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0478-02",
+  "dex": 478,
+  "name": "Mega Froslass",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0478-01",
+  "type1": "ice",
+  "type2": "ghost",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0479-01",
+  "dex": 479,
+  "name": "Rotom",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": "ghost",
+  "base": {
+   "hp": 50,
+   "atk": 50,
+   "def": 77,
+   "spa": 95,
+   "spd": 77,
+   "spe": 91
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0485-01",
+  "dex": 485,
+  "name": "Heatran",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "steel",
+  "base": {
+   "hp": 91,
+   "atk": 90,
+   "def": 106,
+   "spa": 130,
+   "spd": 106,
+   "spe": 77
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0485-02",
+  "dex": 485,
+  "name": "Mega Heatran",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0485-01",
+  "type1": "fire",
+  "type2": "steel",
+  "base": {
+   "hp": 91,
+   "atk": 120,
+   "def": 106,
+   "spa": 175,
+   "spd": 141,
+   "spe": 67
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0486-01",
+  "dex": 486,
+  "name": "Regigigas",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 110,
+   "atk": 160,
+   "def": 110,
+   "spa": 80,
+   "spd": 110,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0497-01",
+  "dex": 497,
+  "name": "Serperior",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": null,
+  "base": {
+   "hp": 75,
+   "atk": 75,
+   "def": 95,
+   "spa": 75,
+   "spd": 95,
+   "spe": 113
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0500-01",
+  "dex": 500,
+  "name": "Emboar",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "fighting",
+  "base": {
+   "hp": 110,
+   "atk": 123,
+   "def": 65,
+   "spa": 100,
+   "spd": 65,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0500-02",
+  "dex": 500,
+  "name": "Mega Emboar",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0500-01",
+  "type1": "fire",
+  "type2": "fighting",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0503-01",
+  "dex": 503,
+  "name": "Samurott",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 95,
+   "atk": 100,
+   "def": 85,
+   "spa": 108,
+   "spd": 70,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0503-02",
+  "dex": 503,
+  "name": "Samurott",
+  "form": "Hisui",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "dark",
+  "base": {
+   "hp": 95,
+   "atk": 100,
+   "def": 85,
+   "spa": 108,
+   "spd": 70,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0505-01",
+  "dex": 505,
+  "name": "Watchog",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 60,
+   "atk": 85,
+   "def": 69,
+   "spa": 60,
+   "spd": 69,
+   "spe": 77
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0510-01",
+  "dex": 510,
+  "name": "Liepard",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": null,
+  "base": {
+   "hp": 64,
+   "atk": 88,
+   "def": 50,
+   "spa": 88,
+   "spd": 50,
+   "spe": 106
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0512-01",
+  "dex": 512,
+  "name": "Simisage",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": null,
+  "base": {
+   "hp": 75,
+   "atk": 98,
+   "def": 63,
+   "spa": 98,
+   "spd": 63,
+   "spe": 101
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0514-01",
+  "dex": 514,
+  "name": "Simisear",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": null,
+  "base": {
+   "hp": 75,
+   "atk": 98,
+   "def": 63,
+   "spa": 98,
+   "spd": 63,
+   "spe": 101
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0516-01",
+  "dex": 516,
+  "name": "Simipour",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 75,
+   "atk": 98,
+   "def": 63,
+   "spa": 98,
+   "spd": 63,
+   "spe": 101
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0518-01",
+  "dex": 518,
+  "name": "Musharna",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": 116,
+   "atk": 55,
+   "def": 85,
+   "spa": 107,
+   "spd": 95,
+   "spe": 29
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0530-01",
+  "dex": 530,
+  "name": "Excadrill",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": "steel",
+  "base": {
+   "hp": 110,
+   "atk": 135,
+   "def": 60,
+   "spa": 50,
+   "spd": 65,
+   "spe": 88
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0530-02",
+  "dex": 530,
+  "name": "Mega Excadrill",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0530-01",
+  "type1": "ground",
+  "type2": "steel",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0531-01",
+  "dex": 531,
+  "name": "Audino",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 103,
+   "atk": 60,
+   "def": 86,
+   "spa": 60,
+   "spd": 86,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0531-02",
+  "dex": 531,
+  "name": "Mega Audino",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0531-01",
+  "type1": "normal",
+  "type2": "fairy",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0534-01",
+  "dex": 534,
+  "name": "Conkeldurr",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": null,
+  "base": {
+   "hp": 105,
+   "atk": 140,
+   "def": 95,
+   "spa": 55,
+   "spd": 65,
+   "spe": 45
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0545-01",
+  "dex": 545,
+  "name": "Scolipede",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "poison",
+  "base": {
+   "hp": 60,
+   "atk": 100,
+   "def": 89,
+   "spa": 55,
+   "spd": 69,
+   "spe": 112
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0545-02",
+  "dex": 545,
+  "name": "Mega Scolipede",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0545-01",
+  "type1": "bug",
+  "type2": "poison",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0547-01",
+  "dex": 547,
+  "name": "Whimsicott",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "fairy",
+  "base": {
+   "hp": 60,
+   "atk": 67,
+   "def": 85,
+   "spa": 77,
+   "spd": 75,
+   "spe": 116
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0553-01",
+  "dex": 553,
+  "name": "Krookodile",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": "dark",
+  "base": {
+   "hp": 95,
+   "atk": 117,
+   "def": 80,
+   "spa": 65,
+   "spd": 70,
+   "spe": 92
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0560-01",
+  "dex": 560,
+  "name": "Scrafty",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": "fighting",
+  "base": {
+   "hp": 65,
+   "atk": 90,
+   "def": 115,
+   "spa": 45,
+   "spd": 115,
+   "spe": 58
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0560-02",
+  "dex": 560,
+  "name": "Mega Scrafty",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0560-01",
+  "type1": "dark",
+  "type2": "fighting",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0563-01",
+  "dex": 563,
+  "name": "Cofagrigus",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": null,
+  "base": {
+   "hp": 58,
+   "atk": 50,
+   "def": 145,
+   "spa": 95,
+   "spd": 105,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0569-01",
+  "dex": 569,
+  "name": "Garbodor",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 95,
+   "def": 82,
+   "spa": 60,
+   "spd": 82,
+   "spe": 75
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0571-01",
+  "dex": 571,
+  "name": "Zoroark",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": null,
+  "base": {
+   "hp": 60,
+   "atk": 105,
+   "def": 60,
+   "spa": 120,
+   "spd": 60,
+   "spe": 105
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0571-02",
+  "dex": 571,
+  "name": "Zoroark",
+  "form": "Hisui",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "ghost",
+  "base": {
+   "hp": 60,
+   "atk": 105,
+   "def": 60,
+   "spa": 120,
+   "spd": 60,
+   "spe": 105
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0579-01",
+  "dex": 579,
+  "name": "Reuniclus",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": 110,
+   "atk": 65,
+   "def": 75,
+   "spa": 125,
+   "spd": 85,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0584-01",
+  "dex": 584,
+  "name": "Vanilluxe",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": null,
+  "base": {
+   "hp": 71,
+   "atk": 95,
+   "def": 85,
+   "spa": 110,
+   "spd": 95,
+   "spe": 79
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0587-01",
+  "dex": 587,
+  "name": "Emolga",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": "flying",
+  "base": {
+   "hp": 55,
+   "atk": 75,
+   "def": 60,
+   "spa": 75,
+   "spd": 60,
+   "spe": 103
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0604-01",
+  "dex": 604,
+  "name": "Eelektross",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 85,
+   "atk": 115,
+   "def": 80,
+   "spa": 105,
+   "spd": 80,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0604-02",
+  "dex": 604,
+  "name": "Mega Eelektross",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0604-01",
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0609-01",
+  "dex": 609,
+  "name": "Chandelure",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": "fire",
+  "base": {
+   "hp": 60,
+   "atk": 55,
+   "def": 90,
+   "spa": 145,
+   "spd": 90,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0609-02",
+  "dex": 609,
+  "name": "Mega Chandelure",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0609-01",
+  "type1": "ghost",
+  "type2": "fire",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0614-01",
+  "dex": 614,
+  "name": "Beartic",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": null,
+  "base": {
+   "hp": 95,
+   "atk": 130,
+   "def": 80,
+   "spa": 70,
+   "spd": 80,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0615-01",
+  "dex": 615,
+  "name": "Cryogonal",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 50,
+   "def": 50,
+   "spa": 95,
+   "spd": 135,
+   "spe": 105
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0618-01",
+  "dex": 618,
+  "name": "Stunfisk",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": "electric",
+  "base": {
+   "hp": 109,
+   "atk": 66,
+   "def": 84,
+   "spa": 81,
+   "spd": 99,
+   "spe": 32
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0618-02",
+  "dex": 618,
+  "name": "Stunfisk",
+  "form": "Galar",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": "steel",
+  "base": {
+   "hp": 109,
+   "atk": 66,
+   "def": 84,
+   "spa": 81,
+   "spd": 99,
+   "spe": 32
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0623-01",
+  "dex": 623,
+  "name": "Golurk",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": "ghost",
+  "base": {
+   "hp": 89,
+   "atk": 124,
+   "def": 80,
+   "spa": 55,
+   "spd": 80,
+   "spe": 55
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0623-02",
+  "dex": 623,
+  "name": "Mega Golurk",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0623-01",
+  "type1": "ground",
+  "type2": "ghost",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0635-01",
+  "dex": 635,
+  "name": "Hydreigon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": "dragon",
+  "base": {
+   "hp": 92,
+   "atk": 105,
+   "def": 90,
+   "spa": 125,
+   "spd": 90,
+   "spe": 98
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0637-01",
+  "dex": 637,
+  "name": "Volcarona",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "fire",
+  "base": {
+   "hp": 85,
+   "atk": 60,
+   "def": 65,
+   "spa": 135,
+   "spd": 105,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0638-01",
+  "dex": 638,
+  "name": "Cobalion",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "fighting",
+  "base": {
+   "hp": 91,
+   "atk": 90,
+   "def": 129,
+   "spa": 90,
+   "spd": 72,
+   "spe": 108
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0639-01",
+  "dex": 639,
+  "name": "Terrakion",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": "fighting",
+  "base": {
+   "hp": 91,
+   "atk": 129,
+   "def": 90,
+   "spa": 72,
+   "spd": 90,
+   "spe": 108
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0640-01",
+  "dex": 640,
+  "name": "Virizion",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "fighting",
+  "base": {
+   "hp": 91,
+   "atk": 90,
+   "def": 72,
+   "spa": 90,
+   "spd": 129,
+   "spe": 108
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0652-01",
+  "dex": 652,
+  "name": "Chesnaught",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "fighting",
+  "base": {
+   "hp": 88,
+   "atk": 107,
+   "def": 122,
+   "spa": 74,
+   "spd": 75,
+   "spe": 64
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0652-02",
+  "dex": 652,
+  "name": "Mega Chesnaught",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0652-01",
+  "type1": "grass",
+  "type2": "fighting",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0655-01",
+  "dex": 655,
+  "name": "Delphox",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "psychic",
+  "base": {
+   "hp": 75,
+   "atk": 69,
+   "def": 72,
+   "spa": 114,
+   "spd": 100,
+   "spe": 104
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0655-02",
+  "dex": 655,
+  "name": "Mega Delphox",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0655-01",
+  "type1": "fire",
+  "type2": "psychic",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0658-01",
+  "dex": 658,
+  "name": "Greninja",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "dark",
+  "base": {
+   "hp": 72,
+   "atk": 95,
+   "def": 67,
+   "spa": 103,
+   "spd": 71,
+   "spe": 122
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0658-02",
+  "dex": 658,
+  "name": "Greninja",
+  "form": "Battle Bond",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "dark",
+  "base": {
+   "hp": 72,
+   "atk": 95,
+   "def": 67,
+   "spa": 103,
+   "spd": 71,
+   "spe": 122
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0660-01",
+  "dex": 660,
+  "name": "Diggersby",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "ground",
+  "base": {
+   "hp": 85,
+   "atk": 56,
+   "def": 77,
+   "spa": 50,
+   "spd": 77,
+   "spe": 78
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0663-01",
+  "dex": 663,
+  "name": "Talonflame",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "flying",
+  "base": {
+   "hp": 78,
+   "atk": 81,
+   "def": 71,
+   "spa": 74,
+   "spd": 69,
+   "spe": 126
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0666-01",
+  "dex": 666,
+  "name": "Vivillon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "flying",
+  "base": {
+   "hp": 80,
+   "atk": 52,
+   "def": 50,
+   "spa": 90,
+   "spd": 50,
+   "spe": 89
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0668-01",
+  "dex": 668,
+  "name": "Pyroar",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "normal",
+  "base": {
+   "hp": 86,
+   "atk": 68,
+   "def": 72,
+   "spa": 109,
+   "spd": 66,
+   "spe": 106
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0668-02",
+  "dex": 668,
+  "name": "Mega Pyroar",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0668-01",
+  "type1": "fire",
+  "type2": "normal",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0670-01",
+  "dex": 670,
+  "name": "Floette",
+  "form": "E",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fairy",
+  "type2": null,
+  "base": {
+   "hp": 74,
+   "atk": 65,
+   "def": 67,
+   "spa": 125,
+   "spd": 128,
+   "spe": 92
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0670-02",
+  "dex": 670,
+  "name": "Mega Floette",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0670-01",
+  "type1": "fairy",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0671-01",
+  "dex": 671,
+  "name": "Florges",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fairy",
+  "type2": null,
+  "base": {
+   "hp": 78,
+   "atk": 65,
+   "def": 68,
+   "spa": 112,
+   "spd": 154,
+   "spe": 75
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0673-01",
+  "dex": 673,
+  "name": "Gogoat",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": null,
+  "base": {
+   "hp": 123,
+   "atk": 100,
+   "def": 62,
+   "spa": 97,
+   "spd": 81,
+   "spe": 68
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0675-01",
+  "dex": 675,
+  "name": "Pangoro",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": "dark",
+  "base": {
+   "hp": 95,
+   "atk": 124,
+   "def": 78,
+   "spa": 69,
+   "spd": 71,
+   "spe": 58
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0676-01",
+  "dex": 676,
+  "name": "Furfrou",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 75,
+   "atk": 80,
+   "def": 60,
+   "spa": 65,
+   "spd": 90,
+   "spe": 102
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0678-01",
+  "dex": 678,
+  "name": "Meowstic",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": 74,
+   "atk": 48,
+   "def": 76,
+   "spa": 83,
+   "spd": 81,
+   "spe": 104
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0678-02",
+  "dex": 678,
+  "name": "Mega Meowstic",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0678-01",
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0681-01",
+  "dex": 681,
+  "name": "Aegislash",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "ghost",
+  "base": {
+   "hp": 60,
+   "atk": 50,
+   "def": 140,
+   "spa": 50,
+   "spd": 140,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0683-01",
+  "dex": 683,
+  "name": "Aromatisse",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fairy",
+  "type2": null,
+  "base": {
+   "hp": 101,
+   "atk": 72,
+   "def": 72,
+   "spa": 99,
+   "spd": 89,
+   "spe": 29
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0685-01",
+  "dex": 685,
+  "name": "Slurpuff",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fairy",
+  "type2": null,
+  "base": {
+   "hp": 82,
+   "atk": 80,
+   "def": 86,
+   "spa": 85,
+   "spd": 75,
+   "spe": 72
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0687-01",
+  "dex": 687,
+  "name": "Malamar",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": "psychic",
+  "base": {
+   "hp": 86,
+   "atk": 92,
+   "def": 88,
+   "spa": 68,
+   "spd": 75,
+   "spe": 73
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0687-02",
+  "dex": 687,
+  "name": "Mega Malamar",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0687-01",
+  "type1": "dark",
+  "type2": "psychic",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0689-01",
+  "dex": 689,
+  "name": "Barbaracle",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": "water",
+  "base": {
+   "hp": 72,
+   "atk": 105,
+   "def": 115,
+   "spa": 54,
+   "spd": 86,
+   "spe": 68
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0689-02",
+  "dex": 689,
+  "name": "Mega Barbaracle",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0689-01",
+  "type1": "rock",
+  "type2": "fighting",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0691-01",
+  "dex": 691,
+  "name": "Dragalge",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": "dragon",
+  "base": {
+   "hp": 65,
+   "atk": 75,
+   "def": 90,
+   "spa": 97,
+   "spd": 123,
+   "spe": 44
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0691-02",
+  "dex": 691,
+  "name": "Mega Dragalge",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0691-01",
+  "type1": "poison",
+  "type2": "dragon",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0693-01",
+  "dex": 693,
+  "name": "Clawitzer",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 71,
+   "atk": 73,
+   "def": 88,
+   "spa": 120,
+   "spd": 89,
+   "spe": 59
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0695-01",
+  "dex": 695,
+  "name": "Heliolisk",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": "normal",
+  "base": {
+   "hp": 62,
+   "atk": 55,
+   "def": 52,
+   "spa": 109,
+   "spd": 94,
+   "spe": 109
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0697-01",
+  "dex": 697,
+  "name": "Tyrantrum",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": "dragon",
+  "base": {
+   "hp": 82,
+   "atk": 121,
+   "def": 119,
+   "spa": 69,
+   "spd": 59,
+   "spe": 71
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0699-01",
+  "dex": 699,
+  "name": "Aurorus",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": "ice",
+  "base": {
+   "hp": 123,
+   "atk": 77,
+   "def": 72,
+   "spa": 99,
+   "spd": 92,
+   "spe": 58
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0700-01",
+  "dex": 700,
+  "name": "Sylveon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fairy",
+  "type2": null,
+  "base": {
+   "hp": 95,
+   "atk": 65,
+   "def": 65,
+   "spa": 110,
+   "spd": 130,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0701-01",
+  "dex": 701,
+  "name": "Hawlucha",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": "flying",
+  "base": {
+   "hp": 78,
+   "atk": 92,
+   "def": 75,
+   "spa": 74,
+   "spd": 63,
+   "spe": 118
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0701-02",
+  "dex": 701,
+  "name": "Mega Hawlucha",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0701-01",
+  "type1": "fighting",
+  "type2": "flying",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0702-01",
+  "dex": 702,
+  "name": "Dedenne",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": "fairy",
+  "base": {
+   "hp": 67,
+   "atk": 58,
+   "def": 57,
+   "spa": 81,
+   "spd": 67,
+   "spe": 101
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0706-01",
+  "dex": 706,
+  "name": "Goodra",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": null,
+  "base": {
+   "hp": 90,
+   "atk": 100,
+   "def": 70,
+   "spa": 110,
+   "spd": 150,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0706-02",
+  "dex": 706,
+  "name": "Goodra",
+  "form": "Hisui",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "dragon",
+  "base": {
+   "hp": 90,
+   "atk": 100,
+   "def": 70,
+   "spa": 110,
+   "spd": 150,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0707-01",
+  "dex": 707,
+  "name": "Klefki",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "fairy",
+  "base": {
+   "hp": 57,
+   "atk": 80,
+   "def": 91,
+   "spa": 80,
+   "spd": 87,
+   "spe": 75
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0709-01",
+  "dex": 709,
+  "name": "Trevenant",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": "grass",
+  "base": {
+   "hp": 85,
+   "atk": 110,
+   "def": 76,
+   "spa": 65,
+   "spd": 82,
+   "spe": 56
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0711-01",
+  "dex": 711,
+  "name": "Gourgeist",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": "grass",
+  "base": {
+   "hp": 65,
+   "atk": 90,
+   "def": 122,
+   "spa": 58,
+   "spd": 75,
+   "spe": 84
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0713-01",
+  "dex": 713,
+  "name": "Avalugg",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": null,
+  "base": {
+   "hp": 95,
+   "atk": 117,
+   "def": 184,
+   "spa": 44,
+   "spd": 46,
+   "spe": 28
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0713-02",
+  "dex": 713,
+  "name": "Avalugg",
+  "form": "Hisui",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ice",
+  "type2": "rock",
+  "base": {
+   "hp": 95,
+   "atk": 117,
+   "def": 184,
+   "spa": 44,
+   "spd": 46,
+   "spe": 28
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0715-01",
+  "dex": 715,
+  "name": "Noivern",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "flying",
+  "type2": "dragon",
+  "base": {
+   "hp": 85,
+   "atk": 70,
+   "def": 80,
+   "spa": 97,
+   "spd": 80,
+   "spe": 123
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0724-01",
+  "dex": 724,
+  "name": "Decidueye",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "ghost",
+  "base": {
+   "hp": 78,
+   "atk": 107,
+   "def": 75,
+   "spa": 100,
+   "spd": 100,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0724-02",
+  "dex": 724,
+  "name": "Decidueye",
+  "form": "Hisui",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "fighting",
+  "base": {
+   "hp": 78,
+   "atk": 107,
+   "def": 75,
+   "spa": 100,
+   "spd": 100,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0727-01",
+  "dex": 727,
+  "name": "Incineroar",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "dark",
+  "base": {
+   "hp": 95,
+   "atk": 115,
+   "def": 90,
+   "spa": 80,
+   "spd": 90,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0730-01",
+  "dex": 730,
+  "name": "Primarina",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "fairy",
+  "base": {
+   "hp": 80,
+   "atk": 74,
+   "def": 74,
+   "spa": 126,
+   "spd": 116,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0733-01",
+  "dex": 733,
+  "name": "Toucannon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "flying",
+  "base": {
+   "hp": 80,
+   "atk": 120,
+   "def": 75,
+   "spa": 75,
+   "spd": 75,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0740-01",
+  "dex": 740,
+  "name": "Crabominable",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": "ice",
+  "base": {
+   "hp": 97,
+   "atk": 132,
+   "def": 77,
+   "spa": 62,
+   "spd": 67,
+   "spe": 43
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0740-02",
+  "dex": 740,
+  "name": "Mega Crabominable",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0740-01",
+  "type1": "fighting",
+  "type2": "ice",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0745-01",
+  "dex": 745,
+  "name": "Lycanroc",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": null,
+  "base": {
+   "hp": 75,
+   "atk": 115,
+   "def": 65,
+   "spa": 55,
+   "spd": 65,
+   "spe": 112
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0748-01",
+  "dex": 748,
+  "name": "Toxapex",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": "water",
+  "base": {
+   "hp": 50,
+   "atk": 63,
+   "def": 152,
+   "spa": 53,
+   "spd": 142,
+   "spe": 35
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0750-01",
+  "dex": 750,
+  "name": "Mudsdale",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": null,
+  "base": {
+   "hp": 100,
+   "atk": 125,
+   "def": 100,
+   "spa": 55,
+   "spd": 85,
+   "spe": 35
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0752-01",
+  "dex": 752,
+  "name": "Araquanid",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "bug",
+  "base": {
+   "hp": 68,
+   "atk": 70,
+   "def": 92,
+   "spa": 50,
+   "spd": 132,
+   "spe": 42
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0758-01",
+  "dex": 758,
+  "name": "Salazzle",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": "fire",
+  "base": {
+   "hp": 68,
+   "atk": 64,
+   "def": 60,
+   "spa": 111,
+   "spd": 60,
+   "spe": 117
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0763-01",
+  "dex": 763,
+  "name": "Tsareena",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": null,
+  "base": {
+   "hp": 72,
+   "atk": 120,
+   "def": 98,
+   "spa": 50,
+   "spd": 98,
+   "spe": 72
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0765-01",
+  "dex": 765,
+  "name": "Oranguru",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "psychic",
+  "base": {
+   "hp": 90,
+   "atk": 60,
+   "def": 80,
+   "spa": 90,
+   "spd": 110,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0766-01",
+  "dex": 766,
+  "name": "Passimian",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": null,
+  "base": {
+   "hp": 100,
+   "atk": 120,
+   "def": 90,
+   "spa": 40,
+   "spd": 60,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0768-01",
+  "dex": 768,
+  "name": "Golisopod",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "water",
+  "base": {
+   "hp": 75,
+   "atk": 125,
+   "def": 140,
+   "spa": 60,
+   "spd": 90,
+   "spe": 40
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0768-02",
+  "dex": 768,
+  "name": "Mega Golisopod",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0768-01",
+  "type1": "bug",
+  "type2": "steel",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0778-01",
+  "dex": 778,
+  "name": "Mimikyu",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": "fairy",
+  "base": {
+   "hp": 55,
+   "atk": 90,
+   "def": 80,
+   "spa": 50,
+   "spd": 105,
+   "spe": 96
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0780-01",
+  "dex": 780,
+  "name": "Drampa",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "dragon",
+  "base": {
+   "hp": 78,
+   "atk": 60,
+   "def": 85,
+   "spa": 135,
+   "spd": 91,
+   "spe": 36
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0780-02",
+  "dex": 780,
+  "name": "Mega Drampa",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0780-01",
+  "type1": "normal",
+  "type2": "dragon",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0784-01",
+  "dex": 784,
+  "name": "Kommo-o",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "fighting",
+  "base": {
+   "hp": 75,
+   "atk": 110,
+   "def": 125,
+   "spa": 100,
+   "spd": 105,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0812-01",
+  "dex": 812,
+  "name": "Rillaboom",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": null,
+  "base": {
+   "hp": 100,
+   "atk": 125,
+   "def": 90,
+   "spa": 60,
+   "spd": 70,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0815-01",
+  "dex": 815,
+  "name": "Cinderace",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 116,
+   "def": 75,
+   "spa": 65,
+   "spd": 75,
+   "spe": 119
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0818-01",
+  "dex": 818,
+  "name": "Inteleon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 70,
+   "atk": 85,
+   "def": 65,
+   "spa": 125,
+   "spd": 65,
+   "spe": 120
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0823-01",
+  "dex": 823,
+  "name": "Corviknight",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "flying",
+  "type2": "steel",
+  "base": {
+   "hp": 98,
+   "atk": 87,
+   "def": 105,
+   "spa": 53,
+   "spd": 85,
+   "spe": 67
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0828-01",
+  "dex": 828,
+  "name": "Thievul",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": null,
+  "base": {
+   "hp": 70,
+   "atk": 58,
+   "def": 58,
+   "spa": 87,
+   "spd": 92,
+   "spe": 90
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0841-01",
+  "dex": 841,
+  "name": "Flapple",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "dragon",
+  "base": {
+   "hp": 70,
+   "atk": 110,
+   "def": 80,
+   "spa": 95,
+   "spd": 60,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0842-01",
+  "dex": 842,
+  "name": "Appletun",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "dragon",
+  "base": {
+   "hp": 110,
+   "atk": 85,
+   "def": 80,
+   "spa": 100,
+   "spd": 80,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0844-01",
+  "dex": 844,
+  "name": "Sandaconda",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": null,
+  "base": {
+   "hp": 72,
+   "atk": 107,
+   "def": 125,
+   "spa": 65,
+   "spd": 70,
+   "spe": 71
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0849-01",
+  "dex": 849,
+  "name": "Toxtricity",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": "poison",
+  "base": {
+   "hp": 75,
+   "atk": 98,
+   "def": 70,
+   "spa": 114,
+   "spd": 70,
+   "spe": 75
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0853-01",
+  "dex": 853,
+  "name": "Grapploct",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 118,
+   "def": 90,
+   "spa": 70,
+   "spd": 80,
+   "spe": 42
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0855-01",
+  "dex": 855,
+  "name": "Polteageist",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": null,
+  "base": {
+   "hp": 60,
+   "atk": 65,
+   "def": 65,
+   "spa": 134,
+   "spd": 114,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0858-01",
+  "dex": 858,
+  "name": "Hatterene",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": "fairy",
+  "base": {
+   "hp": 57,
+   "atk": 90,
+   "def": 95,
+   "spa": 136,
+   "spd": 103,
+   "spe": 29
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0861-01",
+  "dex": 861,
+  "name": "Grimmsnarl",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": "fairy",
+  "base": {
+   "hp": 95,
+   "atk": 120,
+   "def": 65,
+   "spa": 95,
+   "spd": 75,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0863-01",
+  "dex": 863,
+  "name": "Perrserker",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": null,
+  "base": {
+   "hp": 70,
+   "atk": 110,
+   "def": 100,
+   "spa": 50,
+   "spd": 60,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0867-01",
+  "dex": 867,
+  "name": "Runerigus",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ground",
+  "type2": "ghost",
+  "base": {
+   "hp": 58,
+   "atk": 95,
+   "def": 145,
+   "spa": 50,
+   "spd": 105,
+   "spe": 30
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0869-01",
+  "dex": 869,
+  "name": "Alcremie",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fairy",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 60,
+   "def": 75,
+   "spa": 110,
+   "spd": 121,
+   "spe": 64
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0870-01",
+  "dex": 870,
+  "name": "Falinks",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": null,
+  "base": {
+   "hp": 65,
+   "atk": 100,
+   "def": 100,
+   "spa": 70,
+   "spd": 60,
+   "spe": 75
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0870-02",
+  "dex": 870,
+  "name": "Mega Falinks",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0870-01",
+  "type1": "fighting",
+  "type2": null,
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0871-01",
+  "dex": 871,
+  "name": "Pincurchin",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 48,
+   "atk": 101,
+   "def": 95,
+   "spa": 91,
+   "spd": 85,
+   "spe": 15
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0876-01",
+  "dex": 876,
+  "name": "Indeedee",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": "normal",
+  "base": {
+   "hp": 60,
+   "atk": 65,
+   "def": 55,
+   "spa": 105,
+   "spd": 95,
+   "spe": 95
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0877-01",
+  "dex": 877,
+  "name": "Morpeko",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": "dark",
+  "base": {
+   "hp": 58,
+   "atk": 95,
+   "def": 58,
+   "spa": 70,
+   "spd": 58,
+   "spe": 97
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0887-01",
+  "dex": 887,
+  "name": "Dragapult",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "ghost",
+  "base": {
+   "hp": 88,
+   "atk": 120,
+   "def": 75,
+   "spa": 100,
+   "spd": 75,
+   "spe": 142
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0894-01",
+  "dex": 894,
+  "name": "Regieleki",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 100,
+   "def": 50,
+   "spa": 100,
+   "spd": 50,
+   "spe": 200
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0895-01",
+  "dex": 895,
+  "name": "Regidrago",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": null,
+  "base": {
+   "hp": 200,
+   "atk": 100,
+   "def": 50,
+   "spa": 100,
+   "spd": 50,
+   "spe": 80
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0899-01",
+  "dex": 899,
+  "name": "Wyrdeer",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "psychic",
+  "base": {
+   "hp": 103,
+   "atk": 105,
+   "def": 72,
+   "spa": 105,
+   "spd": 75,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0900-01",
+  "dex": 900,
+  "name": "Kleavor",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "bug",
+  "type2": "rock",
+  "base": {
+   "hp": 70,
+   "atk": 135,
+   "def": 95,
+   "spa": 45,
+   "spd": 70,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0902-01",
+  "dex": 902,
+  "name": "Basculegion",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "ghost",
+  "base": {
+   "hp": 120,
+   "atk": 112,
+   "def": 65,
+   "spa": 80,
+   "spd": 75,
+   "spe": 78
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0903-01",
+  "dex": 903,
+  "name": "Sneasler",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": "poison",
+  "base": {
+   "hp": 80,
+   "atk": 130,
+   "def": 60,
+   "spa": 40,
+   "spd": 80,
+   "spe": 120
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0904-01",
+  "dex": 904,
+  "name": "Overqwil",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": "poison",
+  "base": {
+   "hp": 85,
+   "atk": 115,
+   "def": 95,
+   "spa": 65,
+   "spd": 65,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0908-01",
+  "dex": 908,
+  "name": "Meowscarada",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "dark",
+  "base": {
+   "hp": 76,
+   "atk": 110,
+   "def": 70,
+   "spa": 81,
+   "spd": 70,
+   "spe": 123
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0911-01",
+  "dex": 911,
+  "name": "Skeledirge",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "ghost",
+  "base": {
+   "hp": 104,
+   "atk": 75,
+   "def": 100,
+   "spa": 110,
+   "spd": 75,
+   "spe": 66
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0914-01",
+  "dex": 914,
+  "name": "Quaquaval",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": "fighting",
+  "base": {
+   "hp": 85,
+   "atk": 120,
+   "def": 80,
+   "spa": 85,
+   "spd": 75,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0923-01",
+  "dex": 923,
+  "name": "Pawmot",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": "fighting",
+  "base": {
+   "hp": 70,
+   "atk": 115,
+   "def": 70,
+   "spa": 70,
+   "spd": 60,
+   "spe": 105
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0925-01",
+  "dex": 925,
+  "name": "Maushold",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": null,
+  "base": {
+   "hp": 74,
+   "atk": 75,
+   "def": 70,
+   "spa": 65,
+   "spd": 75,
+   "spe": 111
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0930-01",
+  "dex": 930,
+  "name": "Arboliva",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "normal",
+  "base": {
+   "hp": 78,
+   "atk": 69,
+   "def": 90,
+   "spa": 125,
+   "spd": 109,
+   "spe": 39
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0931-01",
+  "dex": 931,
+  "name": "Squawkabilly",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "flying",
+  "base": {
+   "hp": 82,
+   "atk": 96,
+   "def": 51,
+   "spa": 45,
+   "spd": 51,
+   "spe": 92
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0934-01",
+  "dex": 934,
+  "name": "Garganacl",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": null,
+  "base": {
+   "hp": 100,
+   "atk": 100,
+   "def": 130,
+   "spa": 45,
+   "spd": 90,
+   "spe": 35
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0936-01",
+  "dex": 936,
+  "name": "Armarouge",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "psychic",
+  "base": {
+   "hp": 85,
+   "atk": 60,
+   "def": 100,
+   "spa": 125,
+   "spd": 80,
+   "spe": 75
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0937-01",
+  "dex": 937,
+  "name": "Ceruledge",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fire",
+  "type2": "ghost",
+  "base": {
+   "hp": 75,
+   "atk": 125,
+   "def": 80,
+   "spa": 60,
+   "spd": 100,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0939-01",
+  "dex": 939,
+  "name": "Bellibolt",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "electric",
+  "type2": null,
+  "base": {
+   "hp": 109,
+   "atk": 64,
+   "def": 91,
+   "spa": 103,
+   "spd": 83,
+   "spe": 45
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0943-01",
+  "dex": 943,
+  "name": "Mabosstiff",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": null,
+  "base": {
+   "hp": 80,
+   "atk": 120,
+   "def": 90,
+   "spa": 60,
+   "spd": 70,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0945-01",
+  "dex": 945,
+  "name": "Grafaiai",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "poison",
+  "type2": "normal",
+  "base": {
+   "hp": 63,
+   "atk": 95,
+   "def": 65,
+   "spa": 80,
+   "spd": 72,
+   "spe": 110
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0952-01",
+  "dex": 952,
+  "name": "Scovillain",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "fire",
+  "base": {
+   "hp": 65,
+   "atk": 108,
+   "def": 65,
+   "spa": 108,
+   "spd": 65,
+   "spe": 75
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0952-02",
+  "dex": 952,
+  "name": "Mega Scovillain",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0952-01",
+  "type1": "grass",
+  "type2": "fire",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0956-01",
+  "dex": 956,
+  "name": "Espathra",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "psychic",
+  "type2": null,
+  "base": {
+   "hp": 95,
+   "atk": 60,
+   "def": 60,
+   "spa": 101,
+   "spd": 60,
+   "spe": 105
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0959-01",
+  "dex": 959,
+  "name": "Tinkaton",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fairy",
+  "type2": "steel",
+  "base": {
+   "hp": 85,
+   "atk": 75,
+   "def": 77,
+   "spa": 70,
+   "spd": 105,
+   "spe": 94
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0964-01",
+  "dex": 964,
+  "name": "Palafin",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 100,
+   "atk": 70,
+   "def": 72,
+   "spa": 53,
+   "spd": 62,
+   "spe": 100
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0968-01",
+  "dex": 968,
+  "name": "Orthworm",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": null,
+  "base": {
+   "hp": 70,
+   "atk": 85,
+   "def": 145,
+   "spa": 60,
+   "spd": 55,
+   "spe": 65
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0970-01",
+  "dex": 970,
+  "name": "Glimmora",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "rock",
+  "type2": "poison",
+  "base": {
+   "hp": 83,
+   "atk": 55,
+   "def": 90,
+   "spa": 130,
+   "spd": 81,
+   "spe": 86
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0970-02",
+  "dex": 970,
+  "name": "Mega Glimmora",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0970-01",
+  "type1": "rock",
+  "type2": "poison",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0972-01",
+  "dex": 972,
+  "name": "Houndstone",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "ghost",
+  "type2": null,
+  "base": {
+   "hp": 72,
+   "atk": 101,
+   "def": 100,
+   "spa": 50,
+   "spd": 97,
+   "spe": 68
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0973-01",
+  "dex": 973,
+  "name": "Flamigo",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "flying",
+  "type2": "fighting",
+  "base": {
+   "hp": 82,
+   "atk": 115,
+   "def": 74,
+   "spa": 75,
+   "spd": 64,
+   "spe": 90
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0977-01",
+  "dex": 977,
+  "name": "Dondozo",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "water",
+  "type2": null,
+  "base": {
+   "hp": 150,
+   "atk": 100,
+   "def": 115,
+   "spa": 65,
+   "spd": 65,
+   "spe": 35
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0978-01",
+  "dex": 978,
+  "name": "Tatsugiri",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "water",
+  "base": {
+   "hp": 68,
+   "atk": 50,
+   "def": 60,
+   "spa": 120,
+   "spd": 95,
+   "spe": 82
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0978-02",
+  "dex": 978,
+  "name": "Mega Tatsugiri",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0978-01",
+  "type1": "dragon",
+  "type2": "water",
+  "base": {
+   "hp": 68,
+   "atk": 65,
+   "def": 90,
+   "spa": 135,
+   "spd": 125,
+   "spe": 92
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0978-03",
+  "dex": 978,
+  "name": "Mega Tatsugiri",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0978-01",
+  "type1": "dragon",
+  "type2": "water",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0978-04",
+  "dex": 978,
+  "name": "Mega Tatsugiri",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0978-01",
+  "type1": "dragon",
+  "type2": "water",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0979-01",
+  "dex": 979,
+  "name": "Annihilape",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "fighting",
+  "type2": "ghost",
+  "base": {
+   "hp": 110,
+   "atk": 115,
+   "def": 80,
+   "spa": 50,
+   "spd": 90,
+   "spe": 90
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0981-01",
+  "dex": 981,
+  "name": "Farigiraf",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "normal",
+  "type2": "psychic",
+  "base": {
+   "hp": 120,
+   "atk": 90,
+   "def": 70,
+   "spa": 110,
+   "spd": 70,
+   "spe": 60
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0983-01",
+  "dex": 983,
+  "name": "Kingambit",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dark",
+  "type2": "steel",
+  "base": {
+   "hp": 100,
+   "atk": 135,
+   "def": 120,
+   "spa": 60,
+   "spd": 85,
+   "spe": 50
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0998-01",
+  "dex": 998,
+  "name": "Baxcalibur",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "dragon",
+  "type2": "ice",
+  "base": {
+   "hp": 115,
+   "atk": 145,
+   "def": 92,
+   "spa": 75,
+   "spd": 86,
+   "spe": 87
+  },
+  "obtainable": true
+ },
+ {
+  "id": "0998-02",
+  "dex": 998,
+  "name": "Mega Baxcalibur",
+  "form": "Mega",
+  "mega": true,
+  "megaOf": "0998-01",
+  "type1": "dragon",
+  "type2": "ice",
+  "base": {
+   "hp": null,
+   "atk": null,
+   "def": null,
+   "spa": null,
+   "spd": null,
+   "spe": null
+  },
+  "obtainable": true
+ },
+ {
+  "id": "1000-01",
+  "dex": 1000,
+  "name": "Gholdengo",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "ghost",
+  "base": {
+   "hp": 87,
+   "atk": 60,
+   "def": 95,
+   "spa": 133,
+   "spd": 91,
+   "spe": 84
+  },
+  "obtainable": true
+ },
+ {
+  "id": "1013-01",
+  "dex": 1013,
+  "name": "Sinistcha",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "ghost",
+  "base": {
+   "hp": 71,
+   "atk": 60,
+   "def": 106,
+   "spa": 121,
+   "spd": 80,
+   "spe": 70
+  },
+  "obtainable": true
+ },
+ {
+  "id": "1018-01",
+  "dex": 1018,
+  "name": "Archaludon",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "steel",
+  "type2": "dragon",
+  "base": {
+   "hp": 90,
+   "atk": 105,
+   "def": 130,
+   "spa": 125,
+   "spd": 65,
+   "spe": 85
+  },
+  "obtainable": true
+ },
+ {
+  "id": "1019-01",
+  "dex": 1019,
+  "name": "Hydrapple",
+  "form": "Default",
+  "mega": false,
+  "megaOf": null,
+  "type1": "grass",
+  "type2": "dragon",
+  "base": {
+   "hp": 106,
+   "atk": 80,
+   "def": 110,
+   "spa": 120,
+   "spd": 80,
+   "spe": 44
+  },
+  "obtainable": true
+ }
+]

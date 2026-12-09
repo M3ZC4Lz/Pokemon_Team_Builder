@@ -1,0 +1,119 @@
+# Pokémon Website UI/UX Design Direction
+
+Design a website with a distinctive Pokémon theme inspired by the official Pokémon game universe, including Pokémon Scarlet and Violet, Pokémon Legends Arceus, Pokémon Sword and Shield, and Pokémon HOME.
+
+## 1. Design Philosophy
+
+The website should feel like a genuine part of the Pokémon world.
+
+- Pokémon inspired RPG interface
+- Modern Nintendo game UI
+- Clean, playful, premium, and immersive
+- Distinctive Pokémon identity without looking childish
+- Focus on visual appeal and practical usability
+- Avoid generic dashboard designs that lack personality
+
+## 2. Visual Identity
+
+Color Palette
+
+- Primary: Pokémon Blue (#2D75BB)
+- Secondary: Pokémon Red (#E94B4B)
+- Accent: Pokémon Yellow (#FFCB05)
+- Background: Off White (#F5F7FA)
+- Surface: White (#FFFFFF)
+- Text: Dark Navy (#202B3C)
+
+Use colors in a balanced way. Not every color needs to appear on every page.
+
+UI Style
+
+- Moderately rounded corners
+- Soft shadows
+- Clean borders
+- Smooth transitions
+- Layered card design
+- Subtle gradients
+- Friendly typography
+- Iconography inspired by Pokémon games
+
+## 3. Interface Elements
+
+Design interface components with a distinctive Pokémon identity.
+
+- Pokémon style navigation bar
+- Pokédex inspired information cards
+- Poké Ball inspired loading animations
+- Type based color system
+- Game style tabs
+- Interactive cards
+- Custom buttons
+- Badges and status indicators
+- Pokémon style modals and dialogs
+- Responsive sidebar
+
+## 4. Pokémon Type System
+
+Use the official Pokémon type colors as part of the UI design.
+
+- Normal: Gray
+- Fire: Red
+- Water: Blue
+- Electric: Yellow
+- Grass: Green
+- Ice: Cyan
+- Fighting: Orange
+- Poison: Purple
+- Ground: Brown
+- Flying: Light Blue
+- Psychic: Pink
+- Bug: Lime Green
+- Rock: Brown
+- Ghost: Indigo
+- Dragon: Dark Purple
+- Dark: Dark Gray
+- Steel: Silver
+- Fairy: Pink
+
+Maintain consistent type colors throughout the entire website, including type badges, Pokémon cards, filters, and charts.
+
+## 5. Animation and Interaction
+
+- Smooth hover effects
+- Card hover elevation
+- Subtle Pokémon themed animations
+- Smooth page transitions
+- Interactive buttons
+- Loading animations inspired by Pokémon games
+- Micro interactions that enhance the feeling of interacting with a game
+
+Animations must not interfere with usability or negatively affect website performance.
+
+## 6. Layout and Responsive Design
+
+Support the following devices:
+
+- Desktop
+- Tablet
+- Mobile
+
+Follow a mobile first design approach while maintaining visual quality and a consistent UI identity across all screen sizes.
+
+## 7. Important Design Rules
+
+- Do not make the website look like a generic template
+- Avoid excessive use of colors that make the interface look cluttered
+- Do not apply gradients to every element
+- Avoid excessive use of glassmorphism
+- Do not use emojis as substitutes for all icons
+- Prioritize visual hierarchy
+- Ensure information is easy to read and well organized
+- Maintain design consistency across all components
+
+## 8. Final Goal
+
+Create a website that makes users feel like they are entering the Pokémon world when they first visit.
+
+The target is a premium game companion website that combines the visual identity of official Pokémon game interfaces with modern web design.
+
+Prioritize visual appeal, user experience, usability, and a distinctive Pokémon brand identity.

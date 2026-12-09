@@ -1,0 +1,572 @@
+[
+  {
+    "id": "adrenaline-orb",
+    "name": "Adrenaline Orb",
+    "category": null,
+    "effect": null,
+    "acquisition": "SHOP",
+    "vp_price": null,
+    "image": "/items/adrenaline-orb.png",
+    "competitive_note": "Raises Speed when intimidated. Use on Pokémon vulnerable to Intimidate."
+  },
+  {
+    "id": "air-balloon",
+    "name": "Air Balloon",
+    "category": "utility",
+    "effect": "ลอยอยู่บนอากาศ ไม่โดน Ground-type; แตกเมื่อถูกโจมตี",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/air-balloon.png",
+    "competitive_note": "Immune to Ground until hit. Use on Pokémon weak to Ground (e.g., Heatran)."
+  },
+  {
+    "id": "assault-vest",
+    "name": "Assault Vest",
+    "category": null,
+    "effect": null,
+    "acquisition": "SHOP",
+    "vp_price": null,
+    "image": "/items/assault-vest.png",
+    "competitive_note": "+50% SpD, cannot use status moves. Use on special walls (Goodra, Amoonguss)."
+  },
+  {
+    "id": "big-root",
+    "name": "Big Root",
+    "category": "healing",
+    "effect": "HP-stealing move ฟื้น HP ให้ผู้ถือมากขึ้น",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/big-root.png",
+    "competitive_note": "Boosts HP drain moves by 30%. Use with Giga Drain and Leech Life."
+  },
+  {
+    "id": "binding-band",
+    "name": "Binding Band",
+    "category": "offensive",
+    "effect": "binding move แรงขึ้น",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/binding-band.png",
+    "competitive_note": "Boosts binding move damage. Use with Wrap and Fire Spin."
+  },
+  {
+    "id": "black-belt",
+    "name": "Black Belt",
+    "category": "type_booster",
+    "effect": "Fighting-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/black-belt.png",
+    "competitive_note": "Boosts Fighting moves by 20%. Type booster."
+  },
+  {
+    "id": "black-glasses",
+    "name": "Black Glasses",
+    "category": "type_booster",
+    "effect": "Dark-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/black-glasses.png",
+    "competitive_note": "Boosts Dark moves by 20%. Type booster."
+  },
+  {
+    "id": "bright-powder",
+    "name": "Bright Powder",
+    "category": "defensive",
+    "effect": "ลด accuracy ของฝ่ายตรงข้าม",
+    "acquisition": "BEGINNING",
+    "vp_price": null,
+    "image": "/items/bright-powder.png",
+    "competitive_note": "-10% accuracy of opponent. Use for evasion strategies."
+  },
+  {
+    "id": "charcoal",
+    "name": "Charcoal",
+    "category": "type_booster",
+    "effect": "Fire-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/charcoal.png",
+    "competitive_note": "Boosts Fire moves by 20%. Type booster."
+  },
+  {
+    "id": "choice-band",
+    "name": "Choice Band",
+    "category": null,
+    "effect": null,
+    "acquisition": "SHOP",
+    "vp_price": null,
+    "image": "/items/choice-band.png",
+    "competitive_note": "+50% Atk, locks into one move. Use on physical wallbreakers."
+  },
+  {
+    "id": "choice-scarf",
+    "name": "Choice Scarf",
+    "category": "offensive",
+    "effect": "Speed สูงขึ้น แต่ใช้ได้เพียง move เดียว",
+    "acquisition": "BEGINNING",
+    "vp_price": null,
+    "image": "/items/choice-scarf.png",
+    "competitive_note": "+50% Spe, locks into one move. Use for speed control."
+  },
+  {
+    "id": "choice-specs",
+    "name": "Choice Specs",
+    "category": null,
+    "effect": null,
+    "acquisition": "SHOP",
+    "vp_price": null,
+    "image": "/items/choice-specs.png",
+    "competitive_note": "+50% SpA, locks into one move. Use on special wallbreakers."
+  },
+  {
+    "id": "damp-rock",
+    "name": "Damp Rock",
+    "category": "weather",
+    "effect": "Rain นานขึ้น",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/damp-rock.png",
+    "competitive_note": "Extends rain to 8 turns. Use on rain setters."
+  },
+  {
+    "id": "dragon-fang",
+    "name": "Dragon Fang",
+    "category": "type_booster",
+    "effect": "Dragon-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/dragon-fang.png",
+    "competitive_note": "Boosts Dragon moves by 20%. Type booster."
+  },
+  {
+    "id": "eject-button",
+    "name": "Eject Button",
+    "category": null,
+    "effect": null,
+    "acquisition": "SHOP",
+    "vp_price": null,
+    "image": "/items/eject-button.png",
+    "competitive_note": "User switches when hit. Use for pivoting."
+  },
+  {
+    "id": "electric-seed",
+    "name": "Electric Seed",
+    "category": "seed",
+    "effect": "Electric Terrain → Defense +1",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/electric-seed.png",
+    "competitive_note": "Boosts Defense when Electric Terrain is active. Use on terrain abusers."
+  },
+  {
+    "id": "expert-belt",
+    "name": "Expert Belt",
+    "category": "offensive",
+    "effect": "move ที่ super effective แรงขึ้น",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/expert-belt.png",
+    "competitive_note": "+20% on super effective hits. Use for coverage attackers."
+  },
+  {
+    "id": "fairy-feather",
+    "name": "Fairy Feather",
+    "category": "type_booster",
+    "effect": "Fairy-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/fairy-feather.png",
+    "competitive_note": "Boosts Fairy moves by 20%. Type booster."
+  },
+  {
+    "id": "flame-orb",
+    "name": "Flame Orb",
+    "category": null,
+    "effect": null,
+    "acquisition": "SHOP",
+    "vp_price": null,
+    "image": "/items/flame-orb.png",
+    "competitive_note": "Burns holder. Use with Guts/Flare Boost."
+  },
+  {
+    "id": "focus-band",
+    "name": "Focus Band",
+    "category": "defensive",
+    "effect": "อาจรอดตายเหลือ 1 HP",
+    "acquisition": "BEGINNING",
+    "vp_price": null,
+    "image": "/items/focus-band.png",
+    "competitive_note": "10% chance to survive an OHKO. Use as budget Focus Sash."
+  },
+  {
+    "id": "focus-sash",
+    "name": "Focus Sash",
+    "category": "defensive",
+    "effect": "HP เต็มแล้วโดน KO → รอด 1 HP (ครั้งเดียว)",
+    "acquisition": "BEGINNING",
+    "vp_price": null,
+    "image": "/items/focus-sash.png",
+    "competitive_note": "Survive an OHKO at full HP. Use on frail but important Pokémon (Whimsicott, Sneasler)."
+  },
+  {
+    "id": "grassy-seed",
+    "name": "Grassy Seed",
+    "category": "seed",
+    "effect": "Grassy Terrain → Defense +1",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/grassy-seed.png",
+    "competitive_note": "Boosts Defense when Grassy Terrain is active. Use on terrain abusers."
+  },
+  {
+    "id": "hard-stone",
+    "name": "Hard Stone",
+    "category": "type_booster",
+    "effect": "Rock-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/hard-stone.png",
+    "competitive_note": "Boosts Rock moves by 20%. Type booster."
+  },
+  {
+    "id": "iron-ball",
+    "name": "Iron Ball",
+    "category": "utility",
+    "effect": "ลด Speed และทำให้โดน Ground-type ได้",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/iron-ball.png",
+    "competitive_note": "Halves Speed and grounds the holder. Use for Trick Room or to remove Flying immunity."
+  },
+  {
+    "id": "kings-rock",
+    "name": "King's Rock",
+    "category": "offensive",
+    "effect": "อาจทำให้ flinch เมื่อโจมตีสำเร็จ",
+    "acquisition": "BEGINNING",
+    "vp_price": null,
+    "image": "/items/kings-rock.png",
+    "competitive_note": "10% flinch chance. Use for flinch strategies."
+  },
+  {
+    "id": "leek",
+    "name": "Leek",
+    "category": "crit",
+    "effect": "เพิ่ม critical-hit ratio (Farfetch'd / Sirfetch'd)",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/leek.png",
+    "competitive_note": "Raises crit stage by 2 on Farfetch'd/Sirfetch'd."
+  },
+  {
+    "id": "leftovers",
+    "name": "Leftovers",
+    "category": "healing",
+    "effect": "ฟื้น HP เล็กน้อยทุกเทิร์น",
+    "acquisition": "BEGINNING",
+    "vp_price": null,
+    "image": "/items/leftovers.png",
+    "competitive_note": "Heal 1/16 HP per turn. Use on bulky Pokémon for longevity."
+  },
+  {
+    "id": "life-orb",
+    "name": "Life Orb",
+    "category": "offensive",
+    "effect": "move แรงขึ้น แต่เสีย HP เมื่อโจมตี",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/life-orb.png",
+    "competitive_note": "+30% damage, lose 10% max HP per attack. Use on wallbreakers. Sheer Force skips recoil on boosted moves."
+  },
+  {
+    "id": "light-ball",
+    "name": "Light Ball",
+    "category": "type_booster",
+    "effect": "Pikachu: Attack และ Sp. Atk ×2",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/light-ball.png",
+    "competitive_note": "Doubles Pikachu Attack and SpA."
+  },
+  {
+    "id": "light-clay",
+    "name": "Light Clay",
+    "category": "defensive",
+    "effect": "Reflect / Light Screen นานขึ้น",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/light-clay.png",
+    "competitive_note": "Extends screens to 8 turns. Use on screen setters."
+  },
+  {
+    "id": "magnet",
+    "name": "Magnet",
+    "category": "type_booster",
+    "effect": "Electric-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/magnet.png",
+    "competitive_note": "Boosts Electric moves by 20%. Type booster."
+  },
+  {
+    "id": "mental-herb",
+    "name": "Mental Herb",
+    "category": "utility",
+    "effect": "ลบ move-binding effect ครั้งเดียว",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/mental-herb.png",
+    "competitive_note": "Cures Taunt, Encore, etc. once. Use on support Pokémon vulnerable to Taunt."
+  },
+  {
+    "id": "metal-coat",
+    "name": "Metal Coat",
+    "category": "type_booster",
+    "effect": "Steel-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/metal-coat.png",
+    "competitive_note": "Boosts Steel moves by 20%. Type booster."
+  },
+  {
+    "id": "metronome",
+    "name": "Metronome",
+    "category": "offensive",
+    "effect": "move ที่ใช้ซ้ำติดกันแรงขึ้น",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/metronome.png",
+    "competitive_note": "Consecutive same move +20% per use (max 100%). Use on setup sweepers."
+  },
+  {
+    "id": "miracle-seed",
+    "name": "Miracle Seed",
+    "category": "type_booster",
+    "effect": "Grass-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/miracle-seed.png",
+    "competitive_note": "Boosts Grass moves by 20%. Type booster."
+  },
+  {
+    "id": "mirror-herb",
+    "name": "Mirror Herb",
+    "category": null,
+    "effect": null,
+    "acquisition": "SHOP",
+    "vp_price": null,
+    "image": "/items/mirror-herb.png",
+    "competitive_note": "Copies opponent stat boosts once. Use to counter setup."
+  },
+  {
+    "id": "misty-seed",
+    "name": "Misty Seed",
+    "category": "seed",
+    "effect": "Misty Terrain → Sp. Def +1",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/misty-seed.png",
+    "competitive_note": "Boosts SpD when Misty Terrain is active. Use on terrain abusers."
+  },
+  {
+    "id": "muscle-band",
+    "name": "Muscle Band",
+    "category": "offensive",
+    "effect": "physical move +10%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/muscle-band.png",
+    "competitive_note": "+10% physical damage. Use on physical attackers."
+  },
+  {
+    "id": "mystic-water",
+    "name": "Mystic Water",
+    "category": "type_booster",
+    "effect": "Water-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/mystic-water.png",
+    "competitive_note": "Boosts Water moves by 20%. Type booster."
+  },
+  {
+    "id": "never-melt-ice",
+    "name": "Never-Melt Ice",
+    "category": "type_booster",
+    "effect": "Ice-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/never-melt-ice.png",
+    "competitive_note": "Boosts Ice moves by 20%. Type booster."
+  },
+  {
+    "id": "normal-gem",
+    "name": "Normal Gem",
+    "category": "offensive",
+    "effect": "Normal-type move +30% ครั้งเดียว",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/normal-gem.png",
+    "competitive_note": "Boosts one Normal move by 30%. Use on Normal attackers."
+  },
+  {
+    "id": "poison-barb",
+    "name": "Poison Barb",
+    "category": "type_booster",
+    "effect": "Poison-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/poison-barb.png",
+    "competitive_note": "Boosts Poison moves by 20%. Type booster."
+  },
+  {
+    "id": "psychic-seed",
+    "name": "Psychic Seed",
+    "category": "seed",
+    "effect": "Psychic Terrain → Sp. Def +1",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/psychic-seed.png",
+    "competitive_note": "Boosts SpD when Psychic Terrain is active. Use on terrain abusers."
+  },
+  {
+    "id": "quick-claw",
+    "name": "Quick Claw",
+    "category": "utility",
+    "effect": "อาจได้จังหวะก่อน",
+    "acquisition": "BEGINNING",
+    "vp_price": null,
+    "image": "/items/quick-claw.png",
+    "competitive_note": "20% chance to move first. Use on slow Pokémon."
+  },
+  {
+    "id": "red-card",
+    "name": "Red Card",
+    "category": "defensive",
+    "effect": "ถูกโจมตี → ทำให้ผู้โจมตีสลับออก",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/red-card.png",
+    "competitive_note": "Forces attacker to switch. Use to disrupt setup sweepers."
+  },
+  {
+    "id": "rocky-helmet",
+    "name": "Rocky Helmet",
+    "category": "defensive",
+    "effect": "ตอบโต้ผู้ที่สัมผัสตัว",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/rocky-helmet.png",
+    "competitive_note": "1/6 damage to contact attackers. Use on physical walls to punish contact."
+  },
+  {
+    "id": "scope-lens",
+    "name": "Scope Lens",
+    "category": "crit",
+    "effect": "เพิ่ม critical-hit ratio",
+    "acquisition": "SHOP",
+    "vp_price": 1000,
+    "image": "/items/scope-lens.png",
+    "competitive_note": "+1 crit stage. Use on crit-focused attackers."
+  },
+  {
+    "id": "sharp-beak",
+    "name": "Sharp Beak",
+    "category": "type_booster",
+    "effect": "Flying-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/sharp-beak.png",
+    "competitive_note": "Boosts Flying moves by 20%. Type booster."
+  },
+  {
+    "id": "shell-bell",
+    "name": "Shell Bell",
+    "category": "healing",
+    "effect": "ฟื้น HP ตามดาเมจที่ทำได้",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/shell-bell.png",
+    "competitive_note": "Heals 1/8 of damage dealt. Use on bulky attackers."
+  },
+  {
+    "id": "silver-powder",
+    "name": "Silver Powder",
+    "category": "type_booster",
+    "effect": "Bug-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/silver-powder.png",
+    "competitive_note": "Boosts Bug moves by 20%. Type booster."
+  },
+  {
+    "id": "smooth-rock",
+    "name": "Smooth Rock",
+    "category": "weather",
+    "effect": "Sandstorm นานขึ้น",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/smooth-rock.png",
+    "competitive_note": "Extends sand to 8 turns. Use on sand setters."
+  },
+  {
+    "id": "soft-sand",
+    "name": "Soft Sand",
+    "category": "type_booster",
+    "effect": "Ground-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/soft-sand.png",
+    "competitive_note": "Boosts Ground moves by 20%. Type booster."
+  },
+  {
+    "id": "terrain-extender",
+    "name": "Terrain Extender",
+    "category": "terrain",
+    "effect": "terrain จาก move/Ability นานขึ้น",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/terrain-extender.png",
+    "competitive_note": "Extends terrain to 8 turns. Use on terrain setters."
+  },
+  {
+    "id": "toxic-orb",
+    "name": "Toxic Orb",
+    "category": null,
+    "effect": null,
+    "acquisition": "SHOP",
+    "vp_price": null,
+    "image": "/items/toxic-orb.png",
+    "competitive_note": "Poisons holder. Use with Toxic Boost/Guts."
+  },
+  {
+    "id": "twisted-spoon",
+    "name": "Twisted Spoon",
+    "category": "type_booster",
+    "effect": "Psychic-type move +20%",
+    "acquisition": "SHOP",
+    "vp_price": 700,
+    "image": "/items/twisted-spoon.png",
+    "competitive_note": "Boosts Psychic moves by 20%. Type booster."
+  },
+  {
+    "id": "weakness-policy",
+    "name": "Weakness Policy",
+    "category": null,
+    "effect": null,
+    "acquisition": "SHOP",
+    "vp_price": null,
+    "image": "/items/weakness-policy.png",
+    "competitive_note": "+2 Atk/SpA when hit super effectively. Use on bulky setup sweepers."
+  },
+  {
+    "id": "white-herb",
+    "name": "White Herb",
+    "category": "utility",
+    "effect": "คืน stat ที่ถูกลด ครั้งเดียว",
+    "acquisition": "BEGINNING",
+    "vp_price": null,
+    "image": "/items/white-herb.png",
+    "competitive_note": "Restores lowered stats once. Use on Close Combat users or Contrary Pokémon."
+  }
+]

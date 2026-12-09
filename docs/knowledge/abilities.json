@@ -1,0 +1,1591 @@
+[
+  {
+    "id": "adaptability",
+    "name": "Adaptability",
+    "description": "STAB 1.5x → 2x.",
+    "introduced": "",
+    "effect": "STAB 1.5x → 2x.",
+    "competitive_note": "STAB becomes 2x instead of 1.5x. Use on Basculegion and Crawdaunt."
+  },
+  {
+    "id": "aftermath",
+    "name": "Aftermath",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "analytic",
+    "name": "Analytic",
+    "description": "+30% power if it moves last in the turn.",
+    "introduced": "",
+    "effect": "+30% power if it moves last in the turn."
+  },
+  {
+    "id": "anger-point",
+    "name": "Anger Point",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "anticipation",
+    "name": "Anticipation",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "armor-tail",
+    "name": "Armor Tail",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Protects the team from priority moves. Use on Farigiraf."
+  },
+  {
+    "id": "aroma-veil",
+    "name": "Aroma Veil",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "battle-armor",
+    "name": "Battle Armor",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "battle-bond",
+    "name": "Battle Bond",
+    "description": "On knockout, Attack/Sp. Atk/Speed +1 stage once per battle.",
+    "introduced": "",
+    "effect": "On knockout, Attack/Sp. Atk/Speed +1 stage once per battle."
+  },
+  {
+    "id": "berserk",
+    "name": "Berserk",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "big-pecks",
+    "name": "Big Pecks",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "blaze",
+    "name": "Blaze",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts Fire moves at low HP. Standard Fire starter ability."
+  },
+  {
+    "id": "bulletproof",
+    "name": "Bulletproof",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Immune to bullet/ball moves; common on Chesnaught."
+  },
+  {
+    "id": "cheek-pouch",
+    "name": "Cheek Pouch",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "chlorophyll",
+    "name": "Chlorophyll",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Doubles Speed in sun. Use on sun sweepers."
+  },
+  {
+    "id": "clear-body",
+    "name": "Clear Body",
+    "description": "Opponents cannot lower its stats.",
+    "introduced": "",
+    "effect": "Opponents cannot lower its stats.",
+    "competitive_note": "Prevents stat lowering. Use on Metagross and Beldum."
+  },
+  {
+    "id": "cloud-nine",
+    "name": "Cloud Nine",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Negates weather effects. Use on Golduck and Lickilicky."
+  },
+  {
+    "id": "color-change",
+    "name": "Color Change",
+    "description": "Type becomes the type of the last damaging move that hit it.",
+    "introduced": "",
+    "effect": "Type becomes the type of the last damaging move that hit it."
+  },
+  {
+    "id": "commander",
+    "name": "Commander",
+    "description": "Enters Dondozo; Dondozo cannot switch out and gains +2 to all stats.",
+    "introduced": "",
+    "effect": "Enters Dondozo; Dondozo cannot switch out and gains +2 to all stats.",
+    "competitive_note": "Dondozo + Tatsugiri combo; boosts stats."
+  },
+  {
+    "id": "competitive",
+    "name": "Competitive",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises SpA by two stages when a stat is lowered. Use to punish Intimidate on special attackers."
+  },
+  {
+    "id": "compoundeyes",
+    "name": "Compoundeyes",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "contrary",
+    "name": "Contrary",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Stat changes reversed. Use with Leaf Storm/Overheat users for self-boosting."
+  },
+  {
+    "id": "corrosion",
+    "name": "Corrosion",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "costar",
+    "name": "Costar",
+    "description": "Copies an ally's stat changes on entry.",
+    "introduced": "",
+    "effect": "Copies an ally's stat changes on entry.",
+    "competitive_note": "Copies ally's stat changes on entry."
+  },
+  {
+    "id": "cud-chew",
+    "name": "Cud Chew",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "curious-medicine",
+    "name": "Curious Medicine",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "cursed-body",
+    "name": "Cursed Body",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "cute-charm",
+    "name": "Cute Charm",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "damp",
+    "name": "Damp",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "defiant",
+    "name": "Defiant",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises Attack by two stages when a stat is lowered. Use on Kingambit and Annihilape to punish Intimidate."
+  },
+  {
+    "id": "disguise",
+    "name": "Disguise",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Blocks first hit. Use on Mimikyu."
+  },
+  {
+    "id": "download",
+    "name": "Download",
+    "description": "Raises Attack or Sp. Atk based on the foe's lower defense.",
+    "introduced": "",
+    "effect": "Raises Attack or Sp. Atk based on the foe's lower defense.",
+    "competitive_note": "Raises Atk or SpA based on lower defense. Use on Porygon-Z and Genesect."
+  },
+  {
+    "id": "dragons-maw",
+    "name": "Dragon's Maw",
+    "description": "Dragon-type moves +50% damage.",
+    "introduced": "",
+    "effect": "Dragon-type moves +50% damage.",
+    "competitive_note": "Boosts Dragon moves; common on Regidrago."
+  },
+  {
+    "id": "drizzle",
+    "name": "Drizzle",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets rain. Use on Pelipper and Politoed."
+  },
+  {
+    "id": "drought",
+    "name": "Drought",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets harsh sunlight. Use on Mega Charizard Y and Ninetales."
+  },
+  {
+    "id": "dry-skin",
+    "name": "Dry Skin",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Heals in rain, damaged by sun and Fire. Use on Toxicroak."
+  },
+  {
+    "id": "early-bird",
+    "name": "Early Bird",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "earth-eater",
+    "name": "Earth Eater",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "effect-spore",
+    "name": "Effect Spore",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "electric-surge",
+    "name": "Electric Surge",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets Electric Terrain on entry. Use on Tapu Koko."
+  },
+  {
+    "id": "electromorphosis",
+    "name": "Electromorphosis",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "emergency-exit",
+    "name": "Emergency Exit",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Switches out at half HP. Use on Golisopod."
+  },
+  {
+    "id": "flame-body",
+    "name": "Flame Body",
+    "description": "30% chance to burn attackers on contact.",
+    "introduced": "",
+    "effect": "30% chance to burn attackers on contact.",
+    "competitive_note": "Contact may burn attacker. Use on Volcarona and Centiskorch."
+  },
+  {
+    "id": "flash-fire",
+    "name": "Flash Fire",
+    "description": "Absorbs Fire-type moves; own Fire moves deal 1.5x afterwards.",
+    "introduced": "",
+    "effect": "Absorbs Fire-type moves; own Fire moves deal 1.5x afterwards.",
+    "competitive_note": "Immune to Fire, boosts Fire moves. Use on Heatran and Arcanine."
+  },
+  {
+    "id": "flower-veil",
+    "name": "Flower Veil",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "fluffy",
+    "name": "Fluffy",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Halves contact damage but double Fire damage; common on Bewear."
+  },
+  {
+    "id": "forecast",
+    "name": "Forecast",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "forewarn",
+    "name": "Forewarn",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "friend-guard",
+    "name": "Friend Guard",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "frisk",
+    "name": "Frisk",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "fur-coat",
+    "name": "Fur Coat",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Doubles Defense; common on Furfrou."
+  },
+  {
+    "id": "gale-wings",
+    "name": "Gale Wings",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Gives priority to Flying moves at full HP; common on Talonflame."
+  },
+  {
+    "id": "gluttony",
+    "name": "Gluttony",
+    "description": "Uses a berry when HP is below 50%.",
+    "introduced": "",
+    "effect": "Uses a berry when HP is below 50%."
+  },
+  {
+    "id": "good-as-gold",
+    "name": "Good as Gold",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Immune to status moves; common on Gholdengo."
+  },
+  {
+    "id": "gooey",
+    "name": "Gooey",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "grass-pelt",
+    "name": "Grass Pelt",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "grassy-surge",
+    "name": "Grassy Surge",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets Grassy Terrain on entry, boosting Grass moves and healing. Use on Rillaboom for terrain control."
+  },
+  {
+    "id": "guard-dog",
+    "name": "Guard Dog",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "guts",
+    "name": "Guts",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises Attack by 50% when statused. Use with Flame Orb on Ursaring and Heracross."
+  },
+  {
+    "id": "harvest",
+    "name": "Harvest",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "healer",
+    "name": "Healer",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "heatproof",
+    "name": "Heatproof",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Halves Fire damage; common on Bronzong."
+  },
+  {
+    "id": "heavy-metal",
+    "name": "Heavy Metal",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "hospitality",
+    "name": "Hospitality",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Heals ally on entry. Use on Indeedee-F for support."
+  },
+  {
+    "id": "huge-power",
+    "name": "Huge Power",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Doubles Attack; common on Azumarill/Medicham."
+  },
+  {
+    "id": "hunger-switch",
+    "name": "Hunger Switch",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "hustle",
+    "name": "Hustle",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises Attack by 50%, lowers physical accuracy by 20%. Use on Durant and Raticate."
+  },
+  {
+    "id": "hydration",
+    "name": "Hydration",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "hyper-cutter",
+    "name": "Hyper Cutter",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "ice-body",
+    "name": "Ice Body",
+    "description": "Restores 1/16 max HP while snowing.",
+    "introduced": "",
+    "effect": "Restores 1/16 max HP while snowing."
+  },
+  {
+    "id": "illuminate",
+    "name": "Illuminate",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "illusion",
+    "name": "Illusion",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Disguises as last party member; common on Zoroark."
+  },
+  {
+    "id": "immunity",
+    "name": "Immunity",
+    "description": "Cannot be poisoned.",
+    "introduced": "",
+    "effect": "Cannot be poisoned.",
+    "competitive_note": "Immune to poison; common on Snorlax."
+  },
+  {
+    "id": "imposter",
+    "name": "Imposter",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Transforms into opponent; use on Ditto."
+  },
+  {
+    "id": "infiltrator",
+    "name": "Infiltrator",
+    "description": "Ignores Substitute, Reflect, Light Screen and Safeguard from the opponent.",
+    "introduced": "",
+    "effect": "Ignores Substitute, Reflect, Light Screen and Safeguard from the opponent.",
+    "competitive_note": "Bypasses substitutes/screens; common on Chandelure."
+  },
+  {
+    "id": "inner-focus",
+    "name": "Inner Focus",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "insomnia",
+    "name": "Insomnia",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "intimidate",
+    "name": "Intimidate",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Lowers opponent Attack by one stage on entry. Most common ability. Use on bulky physical walls (Incineroar, Salamence). Countered by Defiant/Competitive."
+  },
+  {
+    "id": "iron-fist",
+    "name": "Iron Fist",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts punching moves by 20%. Use on Machamp and Conkeldurr."
+  },
+  {
+    "id": "justified",
+    "name": "Justified",
+    "description": "Attack +1 stage when hit by a Dark-type move.",
+    "introduced": "",
+    "effect": "Attack +1 stage when hit by a Dark-type move."
+  },
+  {
+    "id": "keen-eye",
+    "name": "Keen Eye",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "klutz",
+    "name": "Klutz",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "leaf-guard",
+    "name": "Leaf Guard",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "levitate",
+    "name": "Levitate",
+    "description": "Ground-type damaging moves have no effect; cannot be trapped; no Spikes damage.",
+    "introduced": "",
+    "effect": "Ground-type damaging moves have no effect; cannot be trapped; no Spikes damage.",
+    "competitive_note": "Immune to Ground. Use on Rotom forms and Latias."
+  },
+  {
+    "id": "libero",
+    "name": "Libero",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Changes user type to move type before use (once per switch-in). Use on Cinderace."
+  },
+  {
+    "id": "light-metal",
+    "name": "Light Metal",
+    "description": "Halves weight.",
+    "introduced": "",
+    "effect": "Halves weight."
+  },
+  {
+    "id": "lightning-rod",
+    "name": "Lightning Rod",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Draws Electric moves and boosts SpA; common on Rhyperior."
+  },
+  {
+    "id": "limber",
+    "name": "Limber",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "liquid-ooze",
+    "name": "Liquid Ooze",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "liquid-voice",
+    "name": "Liquid Voice",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Turns sound moves into Water; common on Primarina."
+  },
+  {
+    "id": "long-reach",
+    "name": "Long Reach",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "magic-bounce",
+    "name": "Magic Bounce",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Reflects status moves; common on Hatterene."
+  },
+  {
+    "id": "magic-guard",
+    "name": "Magic Guard",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Immune to indirect damage; common on Clefable/Reuniclus."
+  },
+  {
+    "id": "magician",
+    "name": "Magician",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "magma-armor",
+    "name": "Magma Armor",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "marvel-scale",
+    "name": "Marvel Scale",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises Defense by 50% when statused. Use on Milotic with Flame Orb."
+  },
+  {
+    "id": "mega-launcher",
+    "name": "Mega Launcher",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts pulse/aura moves by 50%. Use on Mega Blastoise and Clawitzer."
+  },
+  {
+    "id": "merciless",
+    "name": "Merciless",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "mimicry",
+    "name": "Mimicry",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "minus",
+    "name": "Minus",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "mirror-armor",
+    "name": "Mirror Armor",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "mold-breaker",
+    "name": "Mold Breaker",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Ignores abilities. Use to bypass Levitate, Sturdy, etc."
+  },
+  {
+    "id": "moody",
+    "name": "Moody",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "motor-drive",
+    "name": "Motor Drive",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Immune to Electric and boosts Speed; common on Electivire."
+  },
+  {
+    "id": "moxie",
+    "name": "Moxie",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises Attack on KO; common on Gyarados/Salamence."
+  },
+  {
+    "id": "multiscale",
+    "name": "Multiscale",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Halves damage at full HP; common on Dragonite."
+  },
+  {
+    "id": "mummy",
+    "name": "Mummy",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "natural-cure",
+    "name": "Natural Cure",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Cures status on switch; common on Blissey."
+  },
+  {
+    "id": "no-guard",
+    "name": "No Guard",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "All moves hit. Use on Machamp for guaranteed Dynamic Punch confusion."
+  },
+  {
+    "id": "oblivious",
+    "name": "Oblivious",
+    "description": "Cannot be infatuated, Intimidated or taunted.",
+    "introduced": "",
+    "effect": "Cannot be infatuated, Intimidated or taunted."
+  },
+  {
+    "id": "opportunist",
+    "name": "Opportunist",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Copies opponent stat boosts; common on Espathra."
+  },
+  {
+    "id": "overcoat",
+    "name": "Overcoat",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Immune to weather and powder; common on Reuniclus."
+  },
+  {
+    "id": "overgrow",
+    "name": "Overgrow",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts Grass moves at low HP. Standard Grass starter ability."
+  },
+  {
+    "id": "own-tempo",
+    "name": "Own Tempo",
+    "description": "Cannot be confused; blocks Intimidate.",
+    "introduced": "",
+    "effect": "Cannot be confused; blocks Intimidate."
+  },
+  {
+    "id": "pickpocket",
+    "name": "Pickpocket",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "pickup",
+    "name": "Pickup",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "pixilate",
+    "name": "Pixilate",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Normal moves become Fairy with 20% boost. Use on Mega Gardevoir and Sylveon."
+  },
+  {
+    "id": "plus",
+    "name": "Plus",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "poison-heal",
+    "name": "Poison Heal",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Heals from poison instead of damage; common on Gliscor."
+  },
+  {
+    "id": "poison-point",
+    "name": "Poison Point",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "poison-touch",
+    "name": "Poison Touch",
+    "description": "30% chance to poison on contact.",
+    "introduced": "",
+    "effect": "30% chance to poison on contact.",
+    "competitive_note": "Contact moves may poison. Use on Toxicroak."
+  },
+  {
+    "id": "prankster",
+    "name": "Prankster",
+    "description": "Status moves get +1 priority; fail against Dark-types.",
+    "introduced": "",
+    "effect": "Status moves get +1 priority; fail against Dark-types.",
+    "competitive_note": "Status moves gain +1 priority. Use on Whimsicott and Grimmsnarl for fast support."
+  },
+  {
+    "id": "pressure",
+    "name": "Pressure",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "protean",
+    "name": "Protean",
+    "description": "Becomes pure type of the move before using it; once per switch in.",
+    "introduced": "",
+    "effect": "Becomes pure type of the move before using it; once per switch in.",
+    "competitive_note": "Changes user type to move type before use. Use on Greninja for STAB on every move."
+  },
+  {
+    "id": "psychic-surge",
+    "name": "Psychic Surge",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets Psychic Terrain, blocks priority moves. Use on Indeedee for priority immunity."
+  },
+  {
+    "id": "punk-rock",
+    "name": "Punk Rock",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts sound moves by 30% and halves sound damage taken. Use on Toxtricity."
+  },
+  {
+    "id": "pure-power",
+    "name": "Pure Power",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Doubles Attack; common on Medicham."
+  },
+  {
+    "id": "purifying-salt",
+    "name": "Purifying Salt",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "queenly-majesty",
+    "name": "Queenly Majesty",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "quick-draw",
+    "name": "Quick Draw",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "quick-feet",
+    "name": "Quick Feet",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises Speed by 50% when statused. Use on Ursaring and Granbull."
+  },
+  {
+    "id": "rain-dish",
+    "name": "Rain Dish",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "rattled",
+    "name": "Rattled",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "receiver",
+    "name": "Receiver",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "reckless",
+    "name": "Reckless",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts recoil moves by 20%. Use on Staraptor and Tauros."
+  },
+  {
+    "id": "refrigerate",
+    "name": "Refrigerate",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Turns Normal moves into Ice; common on Glaceon."
+  },
+  {
+    "id": "regenerator",
+    "name": "Regenerator",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Restores 1/3 HP on switch; common on pivots like Slowbro."
+  },
+  {
+    "id": "ripen",
+    "name": "Ripen",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "rivalry",
+    "name": "Rivalry",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "rock-head",
+    "name": "Rock Head",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "rough-skin",
+    "name": "Rough Skin",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Damages contact attackers for 1/8 HP. Use on Garchomp."
+  },
+  {
+    "id": "run-away",
+    "name": "Run Away",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "sand-force",
+    "name": "Sand Force",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "sand-rush",
+    "name": "Sand Rush",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Doubles Speed in sand. Use on sand sweepers."
+  },
+  {
+    "id": "sand-spit",
+    "name": "Sand Spit",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets Sand when hit; common on Silicobra line."
+  },
+  {
+    "id": "sand-stream",
+    "name": "Sand Stream",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets Sand on entry; common on Tyranitar."
+  },
+  {
+    "id": "sand-veil",
+    "name": "Sand Veil",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "sap-sipper",
+    "name": "Sap Sipper",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Immune to Grass and boosts Attack; common on Azumarill."
+  },
+  {
+    "id": "scrappy",
+    "name": "Scrappy",
+    "description": "Normal/Fighting moves hit Ghost-types; blocks Intimidate.",
+    "introduced": "",
+    "effect": "Normal/Fighting moves hit Ghost-types; blocks Intimidate."
+  },
+  {
+    "id": "seed-sower",
+    "name": "Seed Sower",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets Grassy Terrain when hit; common on Arboliva."
+  },
+  {
+    "id": "sharpness",
+    "name": "Sharpness",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts slicing moves by 50%. Use on Gallade and Samurott."
+  },
+  {
+    "id": "shed-skin",
+    "name": "Shed Skin",
+    "description": "1 in 3 chance each turn of healing a status condition.",
+    "introduced": "",
+    "effect": "1 in 3 chance each turn of healing a status condition.",
+    "competitive_note": "30% chance to cure status each turn; common on Arbok."
+  },
+  {
+    "id": "sheer-force",
+    "name": "Sheer Force",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Secondary effects removed; +30% power. Skips Life Orb recoil on boosted moves. Use on Nidoking and Darmanitan."
+  },
+  {
+    "id": "shell-armor",
+    "name": "Shell Armor",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "shield-dust",
+    "name": "Shield Dust",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "skill-link",
+    "name": "Skill Link",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "slow-start",
+    "name": "Slow Start",
+    "description": "Attack and Speed halved for the first five turns out.",
+    "introduced": "",
+    "effect": "Attack and Speed halved for the first five turns out."
+  },
+  {
+    "id": "slush-rush",
+    "name": "Slush Rush",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Doubles Speed in snow. Use on snow sweepers."
+  },
+  {
+    "id": "sniper",
+    "name": "Sniper",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Critical hits deal 2.25x instead of 1.5x. Use on Drapion and Kingdra."
+  },
+  {
+    "id": "snow-cloak",
+    "name": "Snow Cloak",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "snow-warning",
+    "name": "Snow Warning",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets Snow on entry; common on Abomasnow."
+  },
+  {
+    "id": "solar-power",
+    "name": "Solar Power",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "solid-rock",
+    "name": "Solid Rock",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Reduces super-effective damage; common on Camerupt."
+  },
+  {
+    "id": "soundproof",
+    "name": "Soundproof",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Immune to sound moves; common on Mr. Mime."
+  },
+  {
+    "id": "speed-boost",
+    "name": "Speed Boost",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises Speed each turn; common on Yanmega/Sharpedo."
+  },
+  {
+    "id": "stakeout",
+    "name": "Stakeout",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "stall",
+    "name": "Stall",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "stalwart",
+    "name": "Stalwart",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "stamina",
+    "name": "Stamina",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises Defense when hit. Use on Mudsdale."
+  },
+  {
+    "id": "stance-change",
+    "name": "Stance Change",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Aegislash switches forms; common on Aegislash."
+  },
+  {
+    "id": "static",
+    "name": "Static",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "steadfast",
+    "name": "Steadfast",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "steely-spirit",
+    "name": "Steely Spirit",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts ally Steel moves; common on Perrserker."
+  },
+  {
+    "id": "stench",
+    "name": "Stench",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "sticky-hold",
+    "name": "Sticky Hold",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "storm-drain",
+    "name": "Storm Drain",
+    "description": "Draws in Water-type moves; Sp. Atk +1 when hit by one.",
+    "introduced": "",
+    "effect": "Draws in Water-type moves; Sp. Atk +1 when hit by one.",
+    "competitive_note": "Draws Water moves and boosts SpA; common on Gastrodon."
+  },
+  {
+    "id": "strong-jaw",
+    "name": "Strong Jaw",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts biting moves by 50%. Use on Tyranitar and Arcanine."
+  },
+  {
+    "id": "sturdy",
+    "name": "Sturdy",
+    "description": "Survives at 1 HP from full HP; immune to OHKO moves.",
+    "introduced": "",
+    "effect": "Survives at 1 HP from full HP; immune to OHKO moves.",
+    "competitive_note": "Survives one OHKO at full HP; common on Forretress."
+  },
+  {
+    "id": "suction-cups",
+    "name": "Suction Cups",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "super-luck",
+    "name": "Super Luck",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Raises critical hit stage by 1. Use on Absol and Honchkrow."
+  },
+  {
+    "id": "supersweet-syrup",
+    "name": "Supersweet Syrup",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "supreme-overlord",
+    "name": "Supreme Overlord",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts power per fainted ally; common on Kingambit."
+  },
+  {
+    "id": "surge-surfer",
+    "name": "Surge Surfer",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "swarm",
+    "name": "Swarm",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts Bug moves at low HP; common on Bug-types."
+  },
+  {
+    "id": "sweet-veil",
+    "name": "Sweet Veil",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "swift-swim",
+    "name": "Swift Swim",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Doubles Speed in rain. Use on rain sweepers."
+  },
+  {
+    "id": "symbiosis",
+    "name": "Symbiosis",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "synchronize",
+    "name": "Synchronize",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "tangled-feet",
+    "name": "Tangled Feet",
+    "description": "Evasion +1 stage while confused.",
+    "introduced": "",
+    "effect": "Evasion +1 stage while confused."
+  },
+  {
+    "id": "technician",
+    "name": "Technician",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Boosts moves with base power 60 or less by 50%. Use on Scizor and Breloom."
+  },
+  {
+    "id": "telepathy",
+    "name": "Telepathy",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "thermal-exchange",
+    "name": "Thermal Exchange",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "thick-fat",
+    "name": "Thick Fat",
+    "description": "Fire and Ice-type moves deal 50% damage.",
+    "introduced": "",
+    "effect": "Fire and Ice-type moves deal 50% damage.",
+    "competitive_note": "Halves Fire/Ice damage; common on Snorlax."
+  },
+  {
+    "id": "torrent",
+    "name": "Torrent",
+    "description": "Water moves +50% when HP below 1/3.",
+    "introduced": "",
+    "effect": "Water moves +50% when HP below 1/3.",
+    "competitive_note": "Boosts Water moves at low HP. Standard Water starter ability."
+  },
+  {
+    "id": "tough-claws",
+    "name": "Tough Claws",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Contact moves +30%. Use on Mega Metagross and Mega Charizard X."
+  },
+  {
+    "id": "toxic-boost",
+    "name": "Toxic Boost",
+    "description": "Attack increased by 50% when poisoned.",
+    "introduced": "",
+    "effect": "Attack increased by 50% when poisoned.",
+    "competitive_note": "Raises Attack by 50% when poisoned. Use with Toxic Orb on Zangoose."
+  },
+  {
+    "id": "toxic-debris",
+    "name": "Toxic Debris",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Sets Toxic Spikes when hit; common on Glimmora."
+  },
+  {
+    "id": "trace",
+    "name": "Trace",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "transistor",
+    "name": "Transistor",
+    "description": "Electric-type moves +30% damage.",
+    "introduced": "",
+    "effect": "Electric-type moves +30% damage.",
+    "competitive_note": "Boosts Electric moves; common on Regieleki."
+  },
+  {
+    "id": "unaware",
+    "name": "Unaware",
+    "description": "Ignores the foe's stat modifications.",
+    "introduced": "",
+    "effect": "Ignores the foe's stat modifications.",
+    "competitive_note": "Ignores target stat changes. Use on Quagsire and Clodsire."
+  },
+  {
+    "id": "unburden",
+    "name": "Unburden",
+    "description": "Speed doubles once the held item is consumed.",
+    "introduced": "",
+    "effect": "Speed doubles once the held item is consumed.",
+    "competitive_note": "Doubles Speed when held item is consumed or lost. Use on Sneasler with a consumable item (Focus Sash, Berry)."
+  },
+  {
+    "id": "unnerve",
+    "name": "Unnerve",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "vital-spirit",
+    "name": "Vital Spirit",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "volt-absorb",
+    "name": "Volt Absorb",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Heals from Electric; common on Jolteon/Lanturn."
+  },
+  {
+    "id": "wandering-spirit",
+    "name": "Wandering Spirit",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "water-absorb",
+    "name": "Water Absorb",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Heals from Water; common on Vaporeon."
+  },
+  {
+    "id": "water-bubble",
+    "name": "Water Bubble",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Halves Fire damage and boosts Water moves; common on Araquanid."
+  },
+  {
+    "id": "water-compaction",
+    "name": "Water Compaction",
+    "description": "Defense +2 stages each time hit by a Water-type move.",
+    "introduced": "",
+    "effect": "Defense +2 stages each time hit by a Water-type move."
+  },
+  {
+    "id": "water-veil",
+    "name": "Water Veil",
+    "description": "Cannot be burned.",
+    "introduced": "",
+    "effect": "Cannot be burned."
+  },
+  {
+    "id": "weak-armor",
+    "name": "Weak Armor",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "white-smoke",
+    "name": "White Smoke",
+    "description": "",
+    "introduced": "",
+    "effect": ""
+  },
+  {
+    "id": "zero-to-hero",
+    "name": "Zero to Hero",
+    "description": "",
+    "introduced": "",
+    "effect": "",
+    "competitive_note": "Palafin transforms on switch; common on Palafin."
+  }
+]

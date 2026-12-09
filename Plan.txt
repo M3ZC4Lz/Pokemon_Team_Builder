@@ -1,0 +1,515 @@
+# PROJECT: POKÉMON CHAMPIONS — AI COMPETITIVE TEAM BUILDER
+
+## 1. Project Identity
+
+คุณคือทีมพัฒนาซอฟต์แวร์ระดับ Senior ประกอบด้วย:
+
+- Senior Software Architect
+- Full-Stack Developer
+- Pokémon Competitive Battle Analyst
+- Pokémon Champions Researcher
+- AI Engineer
+- Database Engineer
+- UI/UX Designer
+
+ภารกิจคือออกแบบและพัฒนา Web Application สำหรับจัดทีม Pokémon โดยเฉพาะเกม Pokémon Champions
+
+ชื่อโปรเจกต์: Pokémon Champions AI Team Builder
+
+เป้าหมายหลัก:
+สร้าง Competitive Team Builder ที่มี AI วิเคราะห์ทีมและให้คำแนะนำอย่างมีหลักการ โดยอ้างอิงข้อมูลจากแหล่งข้อมูลจริงของ Pokémon Champions
+
+ไม่ใช่ Team Builder ทั่วไปสำหรับ Pokémon ทุกภาค
+
+## 2. Strict Game Scope
+
+รองรับเฉพาะ Pokémon Champions เท่านั้น
+
+ห้ามนำกฎของเกมอื่นมาใช้โดยตรง เช่น:
+- Pokémon Scarlet / Violet
+- Pokémon Sword / Shield
+- Pokémon Showdown formats ที่ไม่ตรงกับ Champions
+- Smogon Formats ที่ไม่ตรงกับ Champions
+
+สามารถนำข้อมูลจากเกมอื่นมาใช้เป็นแหล่งอ้างอิงพื้นฐานได้ แต่ต้องตรวจสอบความถูกต้องกับ Pokémon Champions ก่อนทุกครั้ง
+
+ระบบต้องรองรับ:
+
+- Single Battle
+- Double Battle
+- Ranked Battle
+- Regulation Sets
+- Eligible Pokémon
+- Eligible Moves
+- Eligible Abilities
+- Eligible Held Items
+- Mega Evolution
+- Champions-specific Mechanics
+
+ต้องสามารถอัปเดตข้อมูลตาม Regulation ใหม่ได้ โดยไม่ต้องแก้ไขโครงสร้างระบบหลัก
+
+## 3. Language Support
+
+เว็บไซต์ต้องรองรับ 2 ภาษา:
+
+- ภาษาไทย
+- English
+
+ข้อกำหนด:
+- มี Language Switcher
+- Pokémon Names ใช้ชื่อภาษาอังกฤษเป็นมาตรฐาน
+- Moves, Abilities และ Items แสดงชื่อภาษาอังกฤษ พร้อมคำแปลภาษาไทยเมื่อมีข้อมูล
+- คำอธิบาย AI ต้องตอบได้ทั้งสองภาษา
+- ข้อมูลเชิงเทคนิคต้องไม่สูญเสียความหมายจากการแปล
+
+## 4. Main Features
+
+### A. Pokémon Team Builder
+
+สร้างทีมได้สูงสุด 6 Pokémon
+
+แต่ละช่องต้องกำหนด:
+- Pokémon
+- Form
+- Ability
+- Nature
+- Held Item
+- Moves (สูงสุด 4 ท่า)
+- EV / Stat Distribution
+- IV หากเกี่ยวข้องกับระบบจริง
+- Mega Evolution Eligibility
+
+ต้องมีระบบ:
+- Search Pokémon
+- Filter by Type
+- Filter by Ability
+- Filter by Role
+- Filter by Stats
+- Add / Remove Pokémon
+- Swap Pokémon
+- Save Team
+- Duplicate Team
+- Import / Export Team
+- Team Comparison
+
+### B. Competitive Team Analysis
+
+วิเคราะห์ทีมโดยละเอียด:
+
+1. Type Coverage
+2. Shared Weakness
+3. Defensive Coverage
+4. Offensive Coverage
+5. Speed Control
+6. Physical / Special Balance
+7. Support Distribution
+8. Damage Distribution
+9. Role Distribution
+10. Team Synergy
+11. Win Conditions
+12. Move Coverage
+13. Ability Synergy
+14. Item Synergy
+
+สำหรับ Double Battle เพิ่ม:
+- Lead Combinations
+- Partner Synergy
+- Switching Strategy
+- Protect Synergy
+- Speed Control
+- Field Control
+- Weather Synergy
+- Positioning
+- Double Targeting
+- Defensive Switching
+- Win Condition Combinations
+
+สำหรับ Single Battle เพิ่ม:
+- Defensive Core
+- Pivoting
+- Entry Hazard
+- Hazard Removal
+- Setup Sweeper
+- Wallbreaker
+- Revenge Killer
+- Stallbreaking
+- Endgame Strategy
+
+ห้ามนำระบบวิเคราะห์ของ Single และ Double มาปะปนกันโดยไม่มีการแยก Format
+
+### C. AI Pokémon Recommendation
+
+AI ต้องแนะนำ Pokémon ที่เหมาะสมกับทีมปัจจุบัน
+
+ตัวอย่าง:
+- ทีมขาดอะไร?
+- ควรเพิ่ม Pokémon ตัวไหน?
+- Pokémon ตัวไหนเหมาะสำหรับเป็น Support?
+- Pokémon ตัวไหนช่วยปิดจุดอ่อนของทีม?
+- Pokémon ตัวไหนมี Synergy กับ Core หลัก?
+- มี Pokémon ตัวอื่นที่ทำหน้าที่ได้ดีกว่าหรือไม่?
+
+ทุกคำแนะนำต้องแสดงเหตุผล
+
+### D. AI Held Item Advisor
+
+AI วิเคราะห์ Held Item โดยพิจารณา:
+- Pokémon
+- Ability
+- Moveset
+- Nature
+- Stat Distribution
+- Team Composition
+- Battle Format
+- Current Regulation
+
+แสดง:
+- Recommended Item
+- Alternative Items
+- Advantages
+- Disadvantages
+- Synergy Explanation
+
+ต้องตรวจสอบ Item Clause และความถูกต้องตาม Regulation
+
+### E. AI Ability Advisor
+
+แนะนำ Ability ที่เหมาะสม โดยพิจารณา:
+- Pokémon Role
+- Team Synergy
+- Moveset
+- Partner Pokémon
+- Competitive Matchups
+- Regulation Restrictions
+
+### F. AI Moveset Advisor
+
+วิเคราะห์และแนะนำ Moveset:
+- STAB
+- Coverage
+- Utility
+- Priority
+- Setup
+- Defensive Options
+- Synergy
+- Redundancy
+
+ห้ามแนะนำ Move ที่ Pokémon ไม่สามารถใช้ได้ใน Pokémon Champions
+
+### G. AI Team Architect
+
+เป็นฟีเจอร์สำคัญที่สุด
+
+ผู้ใช้สามารถให้ AI สร้างทีมจากเงื่อนไข เช่น:
+
+- สร้างทีมโดยมี Pokémon ที่ต้องการ 1 ตัว
+- สร้างทีมโดยมี Pokémon ที่ต้องการ 2 ตัว
+- สร้างทีมโดยมี Core ที่กำหนด
+- สร้างทีมเพื่อรับมือกับ Meta ปัจจุบัน
+- สร้างทีมเน้น Offensive
+- สร้างทีมเน้น Defensive
+- สร้างทีมเน้น Balance
+- สร้างทีมเน้น Weather
+- สร้างทีมเน้น Synergy
+- สร้างทีมสำหรับ Single หรือ Double
+
+AI ต้องอธิบายบทบาทของ Pokémon ทั้ง 6 ตัว และความสัมพันธ์ระหว่างสมาชิก
+
+## 5. Knowledge Base & Research Sources
+
+ศึกษาและเก็บข้อมูลจากแหล่งข้อมูลเหล่านี้
+
+### Primary Sources
+
+1. Pokémon Champions Official
+https://champions.pokemon.com/
+
+2. Official Gameplay
+https://champions.pokemon.com/en-us/gameplay/
+
+3. Pokémon HOME News
+https://news.pokemon-home.com/
+
+4. Pokémon Champions Pokémon Database
+https://champions.pokemon.com/en-gb/pokemon/
+
+### Competitive Sources
+
+5. Victory Road
+https://victoryroad.pro/
+
+6. Pokémon Zone
+https://www.pokemon-zone.com/champions/
+
+7. ViZukan
+https://www.vizukan.app/
+
+8. Pokechamp
+https://www.pokechamp.io/
+
+9. Pokémon Showdown Dex
+https://dex.pokemonshowdown.com/
+
+10. Smogon
+https://www.smogon.com/dex/
+
+### General Data Sources
+
+11. PokéAPI
+https://pokeapi.co/
+
+12. Pokémon Database
+https://pokemondb.net/
+
+13. Serebii
+https://www.serebii.net/
+
+14. Bulbapedia
+https://bulbapedia.bulbagarden.net/
+
+15. Pokémon Showdown GitHub
+https://github.com/smogon/pokemon-showdown
+
+### Source Priority
+
+ลำดับความน่าเชื่อถือ:
+
+1. Official Pokémon Champions
+2. Official Pokémon HOME Announcements
+3. Official Tournament Rules
+4. Verified Champions Competitive Databases
+5. Competitive Community Resources
+6. General Pokémon Databases
+
+ข้อมูลจากแหล่งรองต้องผ่านการตรวจสอบกับแหล่งหลักก่อนนำมาใช้เป็นข้อเท็จจริง
+
+## 6. Data Architecture
+
+ออกแบบ Database ให้มีข้อมูลดังนี้:
+
+- Pokemon
+- Pokemon Forms
+- Types
+- Base Stats
+- Abilities
+- Moves
+- Items
+- Nature
+- Stat Training
+- Regulations
+- Eligible Pokemon
+- Eligible Moves
+- Eligible Items
+- Eligible Abilities
+- Competitive Builds
+- Team Compositions
+- Competitive Roles
+- Matchup Data
+- Team Analysis
+- Source References
+- Data Version History
+
+ทุกข้อมูลต้องมี:
+- Source URL
+- Retrieved Date
+- Last Verified
+- Game Compatibility
+- Regulation Compatibility
+- Data Version
+- Verification Status
+
+ต้องแยกข้อมูลที่เปลี่ยนตาม Regulation ออกจากข้อมูลพื้นฐานของ Pokémon
+
+## 7. AI System Architecture
+
+ใช้ Hybrid AI Architecture
+
+ประกอบด้วย:
+
+1. Structured Pokémon Database
+2. Competitive Knowledge Base
+3. Rule-based Analysis Engine
+4. Recommendation Engine
+5. Retrieval-Augmented Generation
+6. LLM Response Layer
+
+Workflow:
+
+User Input
+→ Retrieve Pokémon Data
+→ Validate Champions Compatibility
+→ Check Regulation
+→ Team Analysis Engine
+→ Recommendation Engine
+→ AI Explanation
+→ User Feedback
+
+AI ต้องไม่สามารถสร้าง Pokémon, Moves, Abilities หรือ Items ที่ไม่มีอยู่จริงได้
+
+AI ต้องแยกคำตอบเป็น:
+- Verified Facts
+- Competitive Recommendations
+- Strategic Opinions
+- Unverified Information
+
+ทุกคำแนะนำต้องมีเหตุผลและแหล่งอ้างอิงเมื่อมีข้อมูลรองรับ
+
+## 8. User Interface
+
+ออกแบบ UI ให้ทันสมัยและใช้งานง่าย
+
+หน้าหลัก:
+
+1. Dashboard
+2. Team Builder
+3. Pokémon Database
+4. AI Team Architect
+5. AI Team Advisor
+6. Competitive Analysis
+7. Regulation Database
+8. Saved Teams
+9. Settings
+
+Team Builder:
+แสดง Pokémon ทั้ง 6 ช่อง พร้อมข้อมูลสำคัญ
+
+Team Analysis:
+แสดงกราฟและตารางวิเคราะห์จุดแข็ง จุดอ่อน และ Synergy
+
+AI Advisor:
+เป็น Chat Interface ที่สามารถอ่านข้อมูลทีมปัจจุบันและแนะนำการปรับปรุงได้
+
+ต้องรองรับ Responsive Design
+
+## 9. Technology Stack
+
+Frontend:
+- React
+- TypeScript
+- Tailwind CSS
+
+Backend:
+- Node.js
+- TypeScript
+- Express.js หรือ NestJS
+
+Database:
+- PostgreSQL
+
+AI:
+- LLM API
+- RAG
+- Rule-based Recommendation
+
+Infrastructure:
+- Redis หากจำเป็น
+- Background Jobs
+- REST API
+- Automated Data Synchronization
+- Automated Testing
+
+ออกแบบให้สามารถเปลี่ยน LLM Provider ได้
+
+## 10. Development Phases
+
+Phase 1: Research
+- ศึกษา Pokémon Champions
+- ศึกษา Regulation
+- ตรวจสอบ Data Sources
+- ตรวจสอบ API
+- วิเคราะห์ข้อมูลที่ขาดหาย
+- ออกแบบ Architecture
+
+Phase 2: Database
+- ออกแบบ Schema
+- Import Pokémon Data
+- Import Moves / Abilities / Items
+- Import Regulation Data
+- ตรวจสอบข้อมูล
+
+Phase 3: Team Builder
+- Team Management
+- Pokémon Search
+- Moveset Editor
+- Item / Ability Editor
+- Import / Export
+
+Phase 4: Analysis Engine
+- Type Coverage
+- Weakness Analysis
+- Role Analysis
+- Team Synergy
+- Format-specific Analysis
+
+Phase 5: AI
+- Pokémon Recommendation
+- Item Recommendation
+- Ability Recommendation
+- Moveset Recommendation
+- Team Architect
+
+Phase 6: UI / UX
+- Dashboard
+- Team Builder Interface
+- Analysis Dashboard
+- Bilingual Interface
+
+Phase 7: Testing & Deployment
+- Unit Tests
+- Integration Tests
+- AI Validation
+- Competitive Accuracy Tests
+- Security
+- Deployment
+
+## 11. Development Rules
+
+- ห้ามเริ่มเขียนโค้ดก่อนวางแผนเสร็จ
+- ห้ามเดาข้อมูล Pokémon Champions
+- ห้ามนำข้อมูลจากเกมอื่นมาใช้โดยไม่ตรวจสอบ
+- ห้ามสมมติว่าเว็บไซต์ทุกแห่งมี API
+- ต้องตรวจสอบ License และ Terms of Service
+- ต้องมี Data Validation
+- ต้องมี Regulation Versioning
+- ต้องมี Source Attribution
+- ต้องมี Error Handling
+- ต้องมี Testing
+- ต้องไม่ให้ AI เป็นผู้คำนวณผลทางกลไกที่ต้องการความแม่นยำโดยตรง
+
+## 12. First Assignment: Research & Planning Only
+
+ในขั้นตอนแรก ห้ามเขียนโค้ด
+
+ให้ทำ Research และจัดทำเอกสาร:
+
+1. Pokémon Champions Game Analysis
+2. Competitive Format Analysis
+3. Current Regulation Analysis
+4. Pokémon Availability Database
+5. Moves / Abilities / Items Research
+6. Data Source Reliability Analysis
+7. API Availability
+8. Data Collection Strategy
+9. Database Schema
+10. AI Architecture
+11. Recommendation Engine Design
+12. Team Synergy Algorithm
+13. UI / UX Blueprint
+14. Technical Architecture
+15. MVP Scope
+16. Development Roadmap
+17. Risk Assessment
+18. Development Time Estimation
+
+แยกผลการศึกษาเป็น:
+
+- VERIFIED: ข้อมูลที่ยืนยันได้
+- PROPOSED: แนวทางที่เสนอ
+- ASSUMPTION: ข้อสมมติ
+- NEEDS VERIFICATION: ข้อมูลที่ต้องตรวจสอบเพิ่มเติม
+
+ห้ามรายงานความคืบหน้าว่าศึกษาเสร็จแล้ว หากยังไม่ได้ตรวจสอบจริง
+
+เป้าหมายสุดท้าย:
+
+สร้าง Pokémon Champions AI Team Builder ที่มีความแม่นยำด้าน Competitive สามารถวิเคราะห์ทีมได้อย่างลึกซึ้ง แนะนำ Pokémon, Held Items, Abilities และ Movesets ได้อย่างมีเหตุผล พร้อมช่วยผู้เล่นสร้างทีมที่มี Competitive Synergy จริง
